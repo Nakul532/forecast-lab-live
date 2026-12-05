@@ -1,0 +1,303 @@
+{
+ "calls_made": 50,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2026-12-05T01:49:34Z",
+ "date": "2026-12-05",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": false,
+   "abstain_votes": 1,
+   "category": "economics",
+   "cited_ids": [
+    "Wf2ad35955e"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-05T01:49:51Z",
+   "inputs_sha256": "741aedbbdb96018f516c046b9dceab21d00a4dbce09d3fd570ad8cb11e9e93d4",
+   "market_id": "2lnA0cpNqU",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.46,
+   "rationale_sha256": "9b3f7ce45639762982f3e563805928584adf53c3be1ef1973967fe58233023c9",
+   "sample_probabilities": [
+    0.35,
+    0.45,
+    0.45,
+    0.5,
+    0.55
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/JasonMendoza2008/will-ethereum-reach-3000-before-eoy",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389100999",
+    "https://en.wikipedia.org/w/index.php?oldid=1384730719"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "Wccd9e7394a"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-05T01:51:15Z",
+   "inputs_sha256": "50729144e8fab29c1be3c6a64ff114c47278947603c50d1f41e04c095670aa8b",
+   "market_id": "2qpCl2N06t",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.97,
+   "rationale_sha256": "c0ea9bc003b7ff2f7275dec36b1e36a0d44ce0c695fe34863719517b43c91944",
+   "sample_probabilities": [
+    0.96,
+    0.98,
+    0.97,
+    0.97,
+    0.97
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Duks/will-gpt6-be-released-before-januar",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1388607037",
+    "https://en.wikipedia.org/w/index.php?oldid=1388606580"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 4,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-05T01:52:54Z",
+   "inputs_sha256": "e09292c82b12ec36bccfb995a830cfed85fb0648c31bfd3dab86a6af0ade8bdb",
+   "market_id": "6puUnhps8E",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.424,
+   "rationale_sha256": "8c271a60476c62ba6550ed60483e8fff2067095ba62bf426eab1926c4307dc71",
+   "sample_probabilities": [
+    0.12,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/andri/will-clankerview-get-100-paying-use",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1388255443",
+    "https://en.wikipedia.org/w/index.php?oldid=1389574014"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 5,
+   "category": "finance",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-05T01:54:34Z",
+   "inputs_sha256": "158fdeee38a1f23c7fae5c9ffe7178b3cde0501949e0b00995e107e86a1d2b2b",
+   "market_id": "JFNosxNG9enJhC7gAtA9",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.5,
+   "rationale_sha256": "9d4709fdc3d3703f69e838f914663d81d8bc4c5064e5a87897ff81f4ef7cac4f",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/dreev/musk-v-mosk-is-tesla-an-enronstyle",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1368729305",
+    "https://en.wikipedia.org/w/index.php?oldid=1353230805"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-05T01:56:15Z",
+   "inputs_sha256": "e90d7272cf3e3cbc3f8002b2c6ed0d547700e577a0929f2ec9e4ccab76737f96",
+   "market_id": "LyPEtt0RhI",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.282,
+   "rationale_sha256": "9f79532af37641859ee4fded8d91cc5a1fb9d9c6ea47e90510baf5d1b71e14e0",
+   "sample_probabilities": [
+    0.22,
+    0.35,
+    0.25,
+    0.27,
+    0.32
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/cash/will-the-bank-of-japan-have-a-negat-9uInydIhNI",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389672918",
+    "https://en.wikipedia.org/w/index.php?oldid=1389674667"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "We1195ad66a"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-05T01:57:54Z",
+   "inputs_sha256": "58162e103fd0e92993d59ba3d07d54257dc562e3fac59ce59667e376e320af02",
+   "market_id": "Rd0pREuq9Q",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.138,
+   "rationale_sha256": "513e609e0019b43388b357d9ee81412f9e6c81304cd30a1b0a6ea057499b8a34",
+   "sample_probabilities": [
+    0.15,
+    0.15,
+    0.15,
+    0.12,
+    0.12
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/jimbot/will-nvidia-announce-a-permanent-ce",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389651039",
+    "https://en.wikipedia.org/w/index.php?oldid=1388636604"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "Wc49e9b4220"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-05T01:59:35Z",
+   "inputs_sha256": "93422d36a445be0297dc9a549b5373df4061d45db7b70f7d6ceb94738136d56e",
+   "market_id": "Uu0yuqdnuy",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.724,
+   "rationale_sha256": "2ce59eef24b2893f1e927a6f3452946f1199c4a0ea75b9c386f6809a155e9bdd",
+   "sample_probabilities": [
+    0.75,
+    0.71,
+    0.72,
+    0.72,
+    0.72
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/TokenS/us-imports-more-lithium-for-consump",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1388271092",
+    "https://en.wikipedia.org/w/index.php?oldid=1387436932"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [
+    "Wd9a2d8ad20"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-05T02:01:15Z",
+   "inputs_sha256": "f63977d15f45ec48da999f891ec651b7a3b219d14478b33bf591a8bc0256ec9f",
+   "market_id": "Xr2XV8ijqkNQceBoBSP9",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.324,
+   "rationale_sha256": "e3411777f603bb7b50d32d56a9927bc5d73598cf60ab02259dda89b767dac21e",
+   "sample_probabilities": [
+    0.42,
+    0.2,
+    0.35,
+    0.35,
+    0.3
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/NcyRocks/will-a-new-ace-attorney-game-be-rel",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1387309798",
+    "https://en.wikipedia.org/w/index.php?oldid=1376816274"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W72df9889b4"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-05T02:02:54Z",
+   "inputs_sha256": "22573fa54fa20c6d5c2c46aa3a201def2c0ede6fe83b89ddf06956eeab4d2eea",
+   "market_id": "hdlC5UN8lg",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.138,
+   "rationale_sha256": "0c67a066f174c8d28be218e095d56c6129b3b64bc682bd3074be106dde1dfd9f",
+   "sample_probabilities": [
+    0.2,
+    0.12,
+    0.15,
+    0.12,
+    0.1
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/CalibratedGhosts/will-apple-ship-a-geminipowered-sir",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389019727",
+    "https://en.wikipedia.org/w/index.php?oldid=1389133856"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 5,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-05T02:04:34Z",
+   "inputs_sha256": "be681073fe555d60b70ff4a4513138d6b0d36cbdc3c75be117bc1669a88c740b",
+   "market_id": "yEsQnpP2st",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.5,
+   "rationale_sha256": "a6ce727d652abf3f4cfd1a26b95da86c1d60aeb0cb3ea13e50ce7bb7a7133219",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/IsaacKing/ai-market-summary-causes-controvers",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389110184",
+    "https://en.wikipedia.org/w/index.php?oldid=1388356309"
+   ]
+  }
+ ],
+ "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+ "selection": {
+  "eligible": 33,
+  "excluded": {
+   "excluded tag": 7
+  },
+  "full_fetched": 40,
+  "open_candidates": 550
+ },
+ "skipped_markets": [],
+ "status": "ok"
+}
