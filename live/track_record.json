@@ -1,0 +1,13 @@
+{
+ "caveat": "Manifold is play money (mana). Aggregates only; no Manifold prices or question text are published here.",
+ "updated_at": "2026-12-05T02:07:28Z",
+ "primary": "pool (w = 0.38 on AI-blind, logit; market alone where the AI abstains) vs market price at t, paired bootstrap 95% interval; the pool beats the market only if the interval is entirely below 0",
+ "forecasts_total": 10,
+ "still_open": 10,
+ "resolved_scored": 0,
+ "resolved_not_scored": {},
+ "scores": "not published until 10 markets have resolved",
+ "by_category": {},
+ "resolved_market_ids": [],
+ "recompute": "python -m forecastlab.live.resolve (reads the day files and Manifold's public API)"
+}
