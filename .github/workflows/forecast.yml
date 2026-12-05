@@ -1,0 +1,49 @@
+# Daily live forecasts (10 markets, Groq free key, ~17 minutes).
+name: daily-forecast
+on:
+  schedule:
+    - cron: "0 6 * * *"        # 06:00 UTC
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: live-chain             # one writer to the chain at a time
+  cancel-in-progress: false
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Stop quietly until the secrets are set
+        id: secrets
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          WIKIMEDIA_CONTACT: ${{ secrets.WIKIMEDIA_CONTACT }}
+        run: |
+          if [ -z "$GROQ_API_KEY" ] || [ -z "$WIKIMEDIA_CONTACT" ]; then
+            echo "Secrets not set yet; no day file written."; echo "ready=no" >> "$GITHUB_OUTPUT"
+          else echo "ready=yes" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/checkout@v4
+        if: steps.secrets.outputs.ready == 'yes'
+      - uses: actions/setup-python@v5
+        if: steps.secrets.outputs.ready == 'yes'
+        with:
+          python-version: "3.11"
+      - run: pip install opentimestamps-client==0.8.0
+        if: steps.secrets.outputs.ready == 'yes'
+      - name: Forecast 10 markets
+        if: steps.secrets.outputs.ready == 'yes'
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          WIKIMEDIA_CONTACT: ${{ secrets.WIKIMEDIA_CONTACT }}
+        run: python -m forecastlab.live.forecast --live-dir live --n 10
+      - run: python verify_chain.py live
+        if: steps.secrets.outputs.ready == 'yes'
+      - name: Commit the day file
+        if: steps.secrets.outputs.ready == 'yes'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add live/
+          git diff --cached --quiet || git commit -m "Forecasts for $(date -u +%F)"
+          git push

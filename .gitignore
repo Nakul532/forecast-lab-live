@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Fetched data and the private log (question text, prices): never published
+data/
+*.ots.bak
