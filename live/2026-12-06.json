@@ -1,0 +1,307 @@
+{
+ "calls_made": 50,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2026-12-06T15:17:06Z",
+ "date": "2026-12-06",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "W4f12a91159"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-06T15:17:19Z",
+   "inputs_sha256": "ad2ded1b022e928da85abbfd81f614207700e199c150d5fd1be8ac41da8d9efd",
+   "market_id": "0CcIFySHc1Yjv6zVLn2K",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.054,
+   "rationale_sha256": "d4876c3bf3bde8c34024708c65a0b21d9fba01bf4678890292b9cd5ab222ae81",
+   "sample_probabilities": [
+    0.03,
+    0.07,
+    0.03,
+    0.07,
+    0.07
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/VerySeriousPoster/will-cryptocurrency-replace-a-major",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1384072148",
+    "https://en.wikipedia.org/w/index.php?oldid=1389619737"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 3,
+   "category": "tech",
+   "cited_ids": [
+    "Wf980bdd200"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-06T15:18:42Z",
+   "inputs_sha256": "6953ac7772b62bd96784b172c6327e325981ece539faba8f45ee0252f94a1e42",
+   "market_id": "5P5S06n2N2",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.39,
+   "rationale_sha256": "f3e939545c23548aaaecd52e283370bd3f26f3a0e676591770083703ad17b58b",
+   "sample_probabilities": [
+    0.2,
+    0.5,
+    0.15,
+    0.5,
+    0.6
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/strutheo/will-tsla-reach-800-in-2026-9ynN09c652",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389835102",
+    "https://en.wikipedia.org/w/index.php?oldid=1389408835"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W2358db1f11",
+    "Wb92b2dfcd6"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-06T15:20:22Z",
+   "inputs_sha256": "da5e88dad8bea0855d33ad8d9f14d2b3d392a16148a3d8538a832f24ed71ff86",
+   "market_id": "C0yNp6hn2A",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.118,
+   "rationale_sha256": "a3bf947daaafa05ed8d3f2d5faae226eca57887912d259cfc0ac86f6b62bd9c0",
+   "sample_probabilities": [
+    0.05,
+    0.12,
+    0.12,
+    0.15,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/__mujeeb/will-google-acquire-anthropic-by-de",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389527273",
+    "https://en.wikipedia.org/w/index.php?oldid=1389583455"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W204cc083a3",
+    "W23b8806a8c"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-06T15:22:02Z",
+   "inputs_sha256": "8f97eaba205da212af5ba70c4458244cd94a4f5672c7579b5e78550950fc4bfe",
+   "market_id": "LqPc5lttnR",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.148,
+   "rationale_sha256": "c36e65756e47bc5e8af19c808a074d0b97c3a2f852acfe1011c3601dcb508fd9",
+   "sample_probabilities": [
+    0.12,
+    0.15,
+    0.12,
+    0.15,
+    0.2
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Stralor/will-a-new-widespread-service-outag",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1388823652",
+    "https://en.wikipedia.org/w/index.php?oldid=1389808618"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 2,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-06T15:23:42Z",
+   "inputs_sha256": "6bdbd83fe35ad2f9c0aeb6ab40e004fe6bfa39493861ea71d3d8dcd7a408aa0e",
+   "market_id": "Q8I0s0SL5u",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.284,
+   "rationale_sha256": "e81cf732a3f6bc6b3999acf5fd2cb01887715e51d78071eb2b474d4e7b5cc48b",
+   "sample_probabilities": [
+    0.15,
+    0.15,
+    0.12,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/SG/will-claude-replace-grok-on-x-in-20",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389813054",
+    "https://en.wikipedia.org/w/index.php?oldid=1389831054"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "Wff939969b1"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-06T15:25:22Z",
+   "inputs_sha256": "cbb4876ab913946c24847c218c16a28b9247e2021380bef5edf1938e3f620573",
+   "market_id": "UdcA9P2ts6",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.292,
+   "rationale_sha256": "7445bea11a6b50e7eb40759269ca0a2192e4fec68c13afe5d565c92a4340b7fa",
+   "sample_probabilities": [
+    0.35,
+    0.12,
+    0.62,
+    0.25,
+    0.12
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/sama/will-spacex-spcx-stock-drop-below-1",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389447908",
+    "https://en.wikipedia.org/w/index.php?oldid=1386695678"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "science",
+   "cited_ids": [
+    "Wa3f59041ae"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-06T15:27:02Z",
+   "inputs_sha256": "bdaf9ca6aee399acf52b77a28b841954f4301732a67dda8ddd8e8c1d78d3af9d",
+   "market_id": "czh6sgdE8h",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.452,
+   "rationale_sha256": "7ef5433e417fa61ab3b903f81c1c0a6151b620474e487b70a31fe3a53dfcf921",
+   "sample_probabilities": [
+    0.25,
+    0.22,
+    0.75,
+    0.22,
+    0.82
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Ziddletwix/will-project-hail-mary-receive-more",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1388518374",
+    "https://en.wikipedia.org/w/index.php?oldid=1387445640"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 1,
+   "category": "entertainment",
+   "cited_ids": [
+    "W13e9c46b26"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-06T15:28:42Z",
+   "inputs_sha256": "940955de62ed2945e89515b9285f6dff70962fc751fc6af4e9dfbfd2e7eb1048",
+   "market_id": "ln3gcg4du7",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.122,
+   "rationale_sha256": "8fa67a7bb4ed6feac789410d7969163190380e12b6fcf364b695fa2efbebe3a7",
+   "sample_probabilities": [
+    0.15,
+    0.15,
+    0.12,
+    0.12,
+    0.07
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Nightsquared/will-jet-lag-the-game-visit-hospent",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1388039023",
+    "https://en.wikipedia.org/w/index.php?oldid=1389288721"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-06T15:30:22Z",
+   "inputs_sha256": "b2ed482988f932fdb6edf3ba1bcf65585da8327cf66693691d8a151cad89a1be",
+   "market_id": "nqRgRO9IpS",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.164,
+   "rationale_sha256": "5e2d570f638b543db636838719c0654a695dd97e77827452a3d6d1349e4b17f7",
+   "sample_probabilities": [
+    0.15,
+    0.22,
+    0.15,
+    0.15,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/ookina_inu/anthropic-deploys-ads-in-claude-web",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389583455",
+    "https://en.wikipedia.org/w/index.php?oldid=1389474814"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-06T15:32:02Z",
+   "inputs_sha256": "0de77f949ea8a50ad32ff61db8f887fd166c0361ff607b40451b96a26bee8850",
+   "market_id": "sSUZtdl9c8",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.02,
+   "rationale_sha256": "746ce655471f13539688358a854d80dc55ff145305d4a12fe657b680959901ec",
+   "sample_probabilities": [
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Bayesian/will-a-nonlab-aionly-effort-solve-a",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1384834278",
+    "https://en.wikipedia.org/w/index.php?oldid=1389929746"
+   ]
+  }
+ ],
+ "prev_hash": "b55385571a2d3989e94c9da4e95e9839e2fd4eaec3ef9d744f52177b0e288bbd",
+ "selection": {
+  "eligible": 35,
+  "excluded": {
+   "excluded tag": 5
+  },
+  "full_fetched": 40,
+  "open_candidates": 550
+ },
+ "skipped_markets": [],
+ "status": "ok"
+}
