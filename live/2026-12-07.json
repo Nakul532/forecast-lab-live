@@ -1,0 +1,300 @@
+{
+ "calls_made": 50,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2026-12-07T18:31:42Z",
+ "date": "2026-12-07",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": false,
+   "abstain_votes": 1,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-07T18:31:59Z",
+   "inputs_sha256": "05160fdfde56b70877b7951eecf34f3bcc03c26c4e57762ebe9c803b9c2a8752",
+   "market_id": "02ZE6hOtSg",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.078,
+   "rationale_sha256": "e38cbacaaedcc5beeb9935dfb14dcb5cee3e3bf4ba47cf5e29614b8c7e06e4de",
+   "sample_probabilities": [
+    0.12,
+    0.05,
+    0.05,
+    0.12,
+    0.05
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/GnosticGirl/will-an-ai-exec-equate-agi-to-relig",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1383768473",
+    "https://en.wikipedia.org/w/index.php?oldid=1386811117"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 3,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-07T18:33:23Z",
+   "inputs_sha256": "f9ca1770d8b5c8f748ef267b48df035d9ff415867767cce6a17d2192db977bdd",
+   "market_id": "0AqEut9qzZ",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.29,
+   "rationale_sha256": "d91dbaa320e6399a7a54f862eb03d749d9e66373315b46efde455355769ec36c",
+   "sample_probabilities": [
+    0.15,
+    0.5,
+    0.15,
+    0.15,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/jgyou/will-pydantic-services-get-acquired",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1388593988"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-07T18:35:03Z",
+   "inputs_sha256": "6bc6c6f01378d671bf912d6604378cb085e89c6123e853b03e7744a15995d8d2",
+   "market_id": "EN9AhNE9zU",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.244,
+   "rationale_sha256": "22e53f0f8eec21708a2ab95f19398169ac46c7f356fbfd099418dd7e4765770f",
+   "sample_probabilities": [
+    0.2,
+    0.3,
+    0.15,
+    0.25,
+    0.32
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/ZlatkoJovicic/will-bitcoin-fall-below-898-ounces",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1388592835",
+    "https://en.wikipedia.org/w/index.php?oldid=1386485910"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "W03161695c8"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-07T18:36:44Z",
+   "inputs_sha256": "75b18e05449a0dcad62ad5462343bc6df65fc32599810d7c4c024b0f8f4f06cd",
+   "market_id": "IqyyUs8czU",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.062,
+   "rationale_sha256": "f95cc2af3ad1a926bc690c6f3c8e6c16199db38251f5932954c24da7c7d7932e",
+   "sample_probabilities": [
+    0.07,
+    0.07,
+    0.07,
+    0.05,
+    0.05
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/BenBako/crypto-will-bitcoin-reach-a-new-all",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1387998997",
+    "https://en.wikipedia.org/w/index.php?oldid=1388111999"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [
+    "W3bf9a610a5"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-07T18:38:24Z",
+   "inputs_sha256": "6d75caf3c91e24c981b98ef1686761c671e3c618e41b183cf32ed8ae4005fd29",
+   "market_id": "NWXabqinfNmBhJBiOfjm",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.098,
+   "rationale_sha256": "a016183dcf08fe95c33a3578adb9030a4381213f2b46d2d0a49797de21022583",
+   "sample_probabilities": [
+    0.1,
+    0.1,
+    0.09,
+    0.1,
+    0.1
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/V4D0NTH8/was-joy-boy-a-giant",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1387778936",
+    "https://en.wikipedia.org/w/index.php?oldid=1389481332"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W2358db1f11"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-07T18:40:04Z",
+   "inputs_sha256": "47e45991d29ea0b13891a28168a007c1c9fb01b5ab0e7f47cb15b6cd4846de12",
+   "market_id": "SluZAhu00h",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.08,
+   "rationale_sha256": "a29f4f5027fb6fdb75bccdc7e258d9787df40436ae8990ccfe120059261ed5eb",
+   "sample_probabilities": [
+    0.12,
+    0.07,
+    0.09,
+    0.05,
+    0.07
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/VladMoor/by-december-31-2026-apple-will-acqu",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390068317",
+    "https://en.wikipedia.org/w/index.php?oldid=1389583455"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "science",
+   "cited_ids": [
+    "Wce48c8cbed"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-07T18:41:44Z",
+   "inputs_sha256": "72455f60ba6bd333ce374dec5b311a26717f6d53e79db73c7e79fed1c8acb467",
+   "market_id": "c27yl1w7l0",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.444,
+   "rationale_sha256": "f478838f8a3b73dba9d5dd1bace927f388d73ea44b27043c0ea8541c655b1bfa",
+   "sample_probabilities": [
+    0.35,
+    0.65,
+    0.35,
+    0.65,
+    0.22
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/JaySocrates/will-the-fda-approve-a-psychedelica-cn3si5tyd6",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1388678439",
+    "https://en.wikipedia.org/w/index.php?oldid=1387664208"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 4,
+   "category": "tech",
+   "cited_ids": [
+    "We922ad8331"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-07T18:43:24Z",
+   "inputs_sha256": "b4b2b6d7bccd7578fa26b13e5087ef9e8156e78282265fec0824c9a1fa94d30a",
+   "market_id": "lqZI99htI0",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.37,
+   "rationale_sha256": "d377a6959f723588eb977c386cf03f30ef471b87be540bf816a9432945f40255",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.15,
+    0.5,
+    0.2
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/MikhailTal/catl-receives-license-renewal-for-y-ZNgIzEOlpA",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1388184589"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-07T18:45:04Z",
+   "inputs_sha256": "8b75a5c49af116115584984155d4593650c88e87c38df8461fe838cbcc41f187",
+   "market_id": "tshCU8dCAE",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.604,
+   "rationale_sha256": "055c1b29db1430b4089ce9f5f69ee7077de02258f3655ab9c36628689a9bffbc",
+   "sample_probabilities": [
+    0.6,
+    0.6,
+    0.6,
+    0.6,
+    0.62
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Gen/will-xai-have-an-ai-model-restricte",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389831054",
+    "https://en.wikipedia.org/w/index.php?oldid=1389348315"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-07T18:46:44Z",
+   "inputs_sha256": "c4756aab6eaa2a53043a881f33dc18b6466e60052d169773827a86213db9b4b8",
+   "market_id": "y6httQzuZd",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.164,
+   "rationale_sha256": "5e156a8cbc640247d2efa9f066a8dae0ed4c848871d281dcfe2ec9a279d919ec",
+   "sample_probabilities": [
+    0.15,
+    0.2,
+    0.12,
+    0.15,
+    0.2
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/SamuelKnoche/will-30year-treasury-yields-go-abov-Ey6tA6n5QR",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389230664",
+    "https://en.wikipedia.org/w/index.php?oldid=1386591409"
+   ]
+  }
+ ],
+ "prev_hash": "378574874f0bb2c6a17a202e94df0cb67ae4535eca8381b9689f64fbb7b69243",
+ "selection": {
+  "eligible": 36,
+  "excluded": {
+   "excluded tag": 3,
+   "no category": 1
+  },
+  "full_fetched": 40,
+  "open_candidates": 543
+ },
+ "skipped_markets": [],
+ "status": "ok"
+}
