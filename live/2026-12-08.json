@@ -1,0 +1,299 @@
+{
+ "calls_made": 50,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2026-12-08T17:41:55Z",
+ "date": "2026-12-08",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": true,
+   "abstain_votes": 5,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-08T17:42:15Z",
+   "inputs_sha256": "bcaea178d9cca4df2c9c3986f9f56849b0c1db557581e3eafa669023911781e4",
+   "market_id": "56ztU8REZ9",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.5,
+   "rationale_sha256": "5ecf22e5a40920d9da507eb02531066f725f65af1042b90bace75a68ce32002f",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/strutheo/will-i-be-single-at-the-end-of-2026",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1383685608",
+    "https://en.wikipedia.org/w/index.php?oldid=1390166307"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W5de2cc823f",
+    "Wffdb4e9a7a"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-08T17:43:39Z",
+   "inputs_sha256": "521deb3ebe3bcac0fc61c8a65a338b33a944811ffa5894458324d0cac9bf1cd2",
+   "market_id": "AS2UqtuqU0",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.106,
+   "rationale_sha256": "64967857e067e906d7b0b509612b00928a4d9beac281df028c4e7f83722df972",
+   "sample_probabilities": [
+    0.07,
+    0.12,
+    0.12,
+    0.07,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/BillyOnions/will-microsoft-close-or-divest-itse",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389000642",
+    "https://en.wikipedia.org/w/index.php?oldid=1389995572"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-08T17:45:20Z",
+   "inputs_sha256": "9706e38c725ecc1e24577a5934cd1c66d8fee8ccfd697a8849f9e7881f32dbd9",
+   "market_id": "O92zs0lth9",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.346,
+   "rationale_sha256": "12cd7deafcb431edc1bb48a364d1c6c31825eae0c85a2a7826bb4f12b6f92e99",
+   "sample_probabilities": [
+    0.32,
+    0.35,
+    0.32,
+    0.42,
+    0.32
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Noit/will-the-uk-enter-a-technical-reces-ZdlApLdgUt",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1388445947",
+    "https://en.wikipedia.org/w/index.php?oldid=1386122636"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 2,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-08T17:46:59Z",
+   "inputs_sha256": "3564f5987c03d876f22be8f51b75d2d0db07f594b28d606890f4ffb984933eb3",
+   "market_id": "P8PLlPLC2l",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.258,
+   "rationale_sha256": "af7de3a33322e7492f623ddabc3ceefe436ff8edc2b7968664014c3dfe2ed172",
+   "sample_probabilities": [
+    0.12,
+    0.5,
+    0.05,
+    0.5,
+    0.12
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/NicholasWeininger/will-we-learn-that-the-outlook-outa",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389898226",
+    "https://en.wikipedia.org/w/index.php?oldid=1387827407"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W28c8572f69",
+    "Wd40263500a"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-08T17:48:39Z",
+   "inputs_sha256": "466d708e795ee18dcb702a1d118b85e99f58515cf64b490763d00f33e9064470",
+   "market_id": "PZ8lRhSuOd",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.19,
+   "rationale_sha256": "195d6c0f72940dc1d5b068937acdbf7747767094c8e0a688109438435304750a",
+   "sample_probabilities": [
+    0.22,
+    0.18,
+    0.15,
+    0.2,
+    0.2
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Bayesian/will-openai-publicly-share-software",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389929746",
+    "https://en.wikipedia.org/w/index.php?oldid=1390142285"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 2,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-08T17:50:19Z",
+   "inputs_sha256": "ea685b4b22a990d676df7f8a51c457c3cc2847bebd869198ae25b5e0ed207436",
+   "market_id": "SRRQScItzl",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.104,
+   "rationale_sha256": "cad0097f66c4cc7a2273d87cb743ded4d7831d0b2a906fcb0cb589ff926f4e4a",
+   "sample_probabilities": [
+    0.12,
+    0.15,
+    0.05,
+    0.05,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/JaundicedBaboon/will-i-successfully-brainwash-mysel",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1386950617",
+    "https://en.wikipedia.org/w/index.php?oldid=1387900892"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-08T17:51:59Z",
+   "inputs_sha256": "80cfdbb6e037cc3e7bdf7fa9f104fee3b8fc00ed65d75dd17f49683a0e66c053",
+   "market_id": "exnw3pa0yy",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.12,
+   "rationale_sha256": "e89e61a467c19af0859203adb67d91b7850547c385dc890a98e4cb0ceaec27e2",
+   "sample_probabilities": [
+    0.15,
+    0.1,
+    0.1,
+    0.15,
+    0.1
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/strutheo/will-cyberpunk-2-release-before-the",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390253056",
+    "https://en.wikipedia.org/w/index.php?oldid=1390274241"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 4,
+   "category": "economics",
+   "cited_ids": [
+    "Wc53a77fa1f"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-08T17:53:39Z",
+   "inputs_sha256": "a6ad67897fac26d1d3d1308b55763a5e59696589eaf82274d88740ddf3134ec2",
+   "market_id": "gZthSslt69",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.57,
+   "rationale_sha256": "eeac35d729b8b03b46506434a5ebfbfe923faaa6c26ddc8a7bb4c94eeae89d44",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.85,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/XCorporation/what-will-nvda-close-above-205-on-d",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1388551967",
+    "https://en.wikipedia.org/w/index.php?oldid=1390281232"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W28c8572f69",
+    "Wc45ddff919"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-08T17:55:19Z",
+   "inputs_sha256": "3c04ebd327142d2ac6f3204dbb5a24d42ece09473be2b9f01b9af2d4ed34a410",
+   "market_id": "qtS2E8ghUI",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.166,
+   "rationale_sha256": "77375b7150bed1950c57cdff623a6731877bd49b7c7df71b437b93203efe940c",
+   "sample_probabilities": [
+    0.15,
+    0.12,
+    0.15,
+    0.26,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Bayesian/will-openai-anthropic-or-google-cut",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389929746",
+    "https://en.wikipedia.org/w/index.php?oldid=1390259092"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 5,
+   "category": "science",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-08T17:56:59Z",
+   "inputs_sha256": "61795025ba9d99347276647ae6e2a0069d5453ee0a65d896fad01b95e171d096",
+   "market_id": "yN2OZ9CCOU",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.5,
+   "rationale_sha256": "180f6ebb91b87db311794823ed0cedb42fdeb348a2ce3c96b2fab1a145bbcc73",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/ChaosIsALadder/slopotopia-have-we-reached-peak-ai",
+   "wikipedia_revisions": []
+  }
+ ],
+ "prev_hash": "9d1e85b87dd536a6458aa7df9e0cdba9f1017b193b077f1ee2824d4310415044",
+ "selection": {
+  "eligible": 37,
+  "excluded": {
+   "excluded tag": 3
+  },
+  "full_fetched": 40,
+  "open_candidates": 534
+ },
+ "skipped_markets": [],
+ "status": "ok"
+}
