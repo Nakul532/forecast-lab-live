@@ -1,0 +1,298 @@
+{
+ "calls_made": 50,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2026-12-09T19:59:33Z",
+ "date": "2026-12-09",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W5f21048de6"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-09T19:59:48Z",
+   "inputs_sha256": "031bcaaeb4b0f67aba9402fa12af944fae0924a32d243b4cfbee2cc84ddc26eb",
+   "market_id": "OdUZqsZlOn",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.222,
+   "rationale_sha256": "d3fee52b7b39626516ee0cf8f0d9ea2b6440580755ffed89c8583c4d26b6ad23",
+   "sample_probabilities": [
+    0.22,
+    0.2,
+    0.22,
+    0.22,
+    0.25
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/HenriThunberg/4-discourse-about-agi-and-superinte",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1388685851",
+    "https://en.wikipedia.org/w/index.php?oldid=1389780743"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-09T20:01:12Z",
+   "inputs_sha256": "4c4a074a5112ce7b4fdf68a22c23d31bf929eb18793cbdd307612ddcb4234bc6",
+   "market_id": "P8ydInqcqR",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.05,
+   "rationale_sha256": "ac6ac5b939245db83990a5aeeacb57625a1401c70c937a7f3c02d4806ac1bb27",
+   "sample_probabilities": [
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/JTX/gold-to-6k-by-end-of-2026",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389926875",
+    "https://en.wikipedia.org/w/index.php?oldid=1366887967"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "W6dc05df97d"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-09T20:02:52Z",
+   "inputs_sha256": "fc5625ee48e0c8174f4981d7b03b5ec4271c945e91bfbd3e6bcde9a7d1969092",
+   "market_id": "Q29chPCq2d",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.262,
+   "rationale_sha256": "e3389fdf00d0231e03eb0929ef82274fbbe4453d5801558fef5001de4a80179b",
+   "sample_probabilities": [
+    0.32,
+    0.35,
+    0.27,
+    0.22,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Jack1/bitcoin-price-between-42-and-47k-at",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390507103",
+    "https://en.wikipedia.org/w/index.php?oldid=1384730719"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 3,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-09T20:04:32Z",
+   "inputs_sha256": "141d75c34ca34f459a74b342c3c0115b504c36942617caa397e4679a66a27c67",
+   "market_id": "SAIUNdCI8U",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.35,
+   "rationale_sha256": "68fe6c5c4469288fd3ea6b69111b8c14fb4a06c3627e699cb071728670ecaeb9",
+   "sample_probabilities": [
+    0.5,
+    0.15,
+    0.5,
+    0.5,
+    0.1
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/MikhailTal/donut-battery-is-essentially-lithiu",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390304580",
+    "https://en.wikipedia.org/w/index.php?oldid=1387847094"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W701ea56221",
+    "We1f71efd49"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-09T20:06:24Z",
+   "inputs_sha256": "bcf24fd29842453d2adb4ca0de94f754d403dde0404a2d09b81f15176915d850",
+   "market_id": "cUC2dnOh6s",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.176,
+   "rationale_sha256": "3037f97a54e703ce29d2700f25833c61e543b6031bb9496245ec8036ec89f415",
+   "sample_probabilities": [
+    0.15,
+    0.32,
+    0.07,
+    0.27,
+    0.07
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Chadil9gh/will-an-aigenerated-song-reach-1-on-AChOlEgRR0",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390353857",
+    "https://en.wikipedia.org/w/index.php?oldid=1389657430"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 1,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-09T20:08:05Z",
+   "inputs_sha256": "6983c433e8b8535df596908962031077c8db97358905cfcceeb197bc6581a18d",
+   "market_id": "cppdlAuLz2",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.188,
+   "rationale_sha256": "fa13356839b87d0127329fc4846fd24108bfafea2a322204cbc6febb0fbcfa97",
+   "sample_probabilities": [
+    0.5,
+    0.15,
+    0.05,
+    0.12,
+    0.12
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/musteval/ai-bypass-coding-entirely-by-eoy-20-h9ytqdgCqP",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1384730719",
+    "https://en.wikipedia.org/w/index.php?oldid=1385993712"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 2,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-09T20:09:45Z",
+   "inputs_sha256": "a9f9ef7327c25687b9f751f744f302eae7b39958a500b1364aa18727b71d3fbf",
+   "market_id": "h2gUn9h5Ou",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.132,
+   "rationale_sha256": "ea100b8c79b4769008494002291b8cf2be466c618426dd1818b3a776eeffff73",
+   "sample_probabilities": [
+    0.07,
+    0.05,
+    0.02,
+    0.02,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/00Cg9/p-vs-np-solved-by-eoy-2026",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1384730719",
+    "https://en.wikipedia.org/w/index.php?oldid=1389850182"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "science",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-09T20:11:25Z",
+   "inputs_sha256": "eb17a6b97f7bb11beac88ad4b4424b5ef9813173e6cfd2bc2047cee3db9565b5",
+   "market_id": "p5OZPCCNOd",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.082,
+   "rationale_sha256": "ae888ea1deccb8a0849bc3c57b2d49212e50ea8189121261d5ab1c72fe73f4d0",
+   "sample_probabilities": [
+    0.15,
+    0.05,
+    0.07,
+    0.07,
+    0.07
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/JimMcMillan/will-a-second-us-state-impose-a-sta",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1388636853",
+    "https://en.wikipedia.org/w/index.php?oldid=1387419884"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-09T20:13:05Z",
+   "inputs_sha256": "e106804242ce3ea3debd785795e1825a77a90333c9dc9e0be7df990c83cccff8",
+   "market_id": "ulul6RA9cn",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.132,
+   "rationale_sha256": "71e562777b2b3ddec469b6daeea69e0e2196a4247dc3a0cafaec12d4c19faab8",
+   "sample_probabilities": [
+    0.12,
+    0.12,
+    0.15,
+    0.15,
+    0.12
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/DeltaTeePrime/will-openai-be-ordered-to-pay-fines",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390488720",
+    "https://en.wikipedia.org/w/index.php?oldid=1389558719"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-09T20:14:45Z",
+   "inputs_sha256": "b6f4c9181f61e483569f25ccd9ab68792d1b976082b5f77bbfe8cc9b04ac9550",
+   "market_id": "wk3bn8rprt",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.116,
+   "rationale_sha256": "4e7c2cd4ce9dffefa4232ba775239131b92622f7bdd1a94b304c193a959c5d4b",
+   "sample_probabilities": [
+    0.12,
+    0.12,
+    0.12,
+    0.1,
+    0.12
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/strutheo/will-an-official-trailer-for-flubbe-gmfkckej4x",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389824956",
+    "https://en.wikipedia.org/w/index.php?oldid=1383489324"
+   ]
+  }
+ ],
+ "prev_hash": "2a2957d2798da372e8d0814816560da4858c14486c9a820cd6df4aeb4b2c1c74",
+ "selection": {
+  "eligible": 34,
+  "excluded": {
+   "excluded tag": 6
+  },
+  "full_fetched": 40,
+  "open_candidates": 525
+ },
+ "skipped_markets": [],
+ "status": "ok"
+}
