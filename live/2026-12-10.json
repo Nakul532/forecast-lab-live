@@ -1,0 +1,304 @@
+{
+ "calls_made": 50,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2026-12-10T21:58:44Z",
+ "date": "2026-12-10",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [
+    "W1a0512567f"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-10T21:58:59Z",
+   "inputs_sha256": "d67ba1c4e99cdaafb053bae532b704a9d7eb4d2cdc8fcfa4eea584f41753627d",
+   "market_id": "DNahmCOd7UIEL9g1uZl5",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.11,
+   "rationale_sha256": "30cc80ebfdafcd4bcf79a2cf4a6f98ce00e94cdd2a1a1f84c9e6628dcee86c35",
+   "sample_probabilities": [
+    0.12,
+    0.07,
+    0.12,
+    0.12,
+    0.12
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/TheSchwa/will-a-taskmaster-us-reboot-air-bef",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1387255340",
+    "https://en.wikipedia.org/w/index.php?oldid=1390695653"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W5f9840bdc2"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-10T22:00:24Z",
+   "inputs_sha256": "e50313184138e85c1b2603a6741d29c7674c814bbffc16a2d5732744106f4573",
+   "market_id": "IzgQuP696y",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.554,
+   "rationale_sha256": "e209a7445c8314756390f8be6f1686aeb9a7b86af44bf252381d27b99ed59ef8",
+   "sample_probabilities": [
+    0.25,
+    0.7,
+    0.6,
+    0.62,
+    0.6
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/JaundicedBaboon/before-2027-will-llms-be-able-to-pl",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390750740",
+    "https://en.wikipedia.org/w/index.php?oldid=1387274919"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "Wccba793b92"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-10T22:02:04Z",
+   "inputs_sha256": "f74965886161e2b0362db2d8ca20ef74f1ca96da1d33b5864277ed79ede697d5",
+   "market_id": "Unp8Es0tlC",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.258,
+   "rationale_sha256": "dacc543071968011066ba1a75aad0986872e07a112aca37cf762c0c0b3ec29ba",
+   "sample_probabilities": [
+    0.35,
+    0.12,
+    0.35,
+    0.32,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/strutheo/will-tsmc-have-a-market-cap-of-2-tr-cQd5cPOPCS",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390419869",
+    "https://en.wikipedia.org/w/index.php?oldid=1389779166"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "science",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-10T22:03:44Z",
+   "inputs_sha256": "c86a4460fcf98e42059e3d5efe7f39a4a632f1533bccb0362f44426dadf23858",
+   "market_id": "WjfiymTFSyB0WDarVgJv",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.07,
+   "rationale_sha256": "0dae538465abaea27439fafba5198a4ba2aa9e19c409179998322208136742cb",
+   "sample_probabilities": [
+    0.07,
+    0.07,
+    0.07,
+    0.07,
+    0.07
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/strutheo/will-someone-run-doom-on-a-quantum",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1388016836",
+    "https://en.wikipedia.org/w/index.php?oldid=1357505869"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-10T22:05:25Z",
+   "inputs_sha256": "0e0d12890c23701fb34ceedc5a26ccc764082b162144a13a10da44b1310a42f4",
+   "market_id": "c6zlRyslpq",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.208,
+   "rationale_sha256": "d4cf09face84e066ef8e664846fe9a5711b5591c4903e109cf7ee625de794660",
+   "sample_probabilities": [
+    0.25,
+    0.15,
+    0.27,
+    0.15,
+    0.22
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/RealityGame/will-there-be-a-data-leak-of-person-hpcuZUPCI2",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390322153",
+    "https://en.wikipedia.org/w/index.php?oldid=1390766628"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 1,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-10T22:07:04Z",
+   "inputs_sha256": "b79c817d937a984b3219ee3e1935962565773a9913dd2f4511a15550723c1480",
+   "market_id": "hISQySnLnu",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.184,
+   "rationale_sha256": "3ccc551663d7e3f74bcff5d2e4325b7ed401701572c3d7e1ae20b8460670e774",
+   "sample_probabilities": [
+    0.15,
+    0.15,
+    0.32,
+    0.15,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/DaftPunkRock/acx-2026-will-the-sp-500-close-abov",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390394583",
+    "https://en.wikipedia.org/w/index.php?oldid=1387495237"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W988e9fc669"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-10T22:08:44Z",
+   "inputs_sha256": "ffca0efbcc2b88d46d62c9cd2aef103fc7f9d8e1745f3101c135ea95ced5b79b",
+   "market_id": "nqcIE0NyIL",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.184,
+   "rationale_sha256": "954bcc4c3d2ff20a47710cb6bd18f722c2ba3bf841d96fd7d8d3292bb2aa0624",
+   "sample_probabilities": [
+    0.25,
+    0.15,
+    0.2,
+    0.12,
+    0.2
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/JaundicedBaboon/anthropic-2026-revenue-60b",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390637574",
+    "https://en.wikipedia.org/w/index.php?oldid=1390624665"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 5,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-10T22:10:24Z",
+   "inputs_sha256": "ee5570cacfa81c08b3f1231feb7c35681085ef02e8f800e508ad2cf5d4f79707",
+   "market_id": "ns2IguZClh",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.5,
+   "rationale_sha256": "3dc98c2c0f05338ad360f7502400fd237feb5a99696ca8502367c8e912fd3386",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/JoeandSeth/will-i-publish-more-substack-articl",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390436946",
+    "https://en.wikipedia.org/w/index.php?oldid=1390108473"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 2,
+   "category": "economics",
+   "cited_ids": [
+    "W5bdb478d53"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-10T22:12:04Z",
+   "inputs_sha256": "ea0d1cdb9d8ed564d72dd6c66192f9d0b8e10d850e6d13fd18da1dfed8231efc",
+   "market_id": "qduRPsIy5c",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.464,
+   "rationale_sha256": "92583cf8f53129aac0c222717c316e94995e83f1d36a7969a46b36c02da5271c",
+   "sample_probabilities": [
+    0.35,
+    0.5,
+    0.5,
+    0.42,
+    0.55
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/SuperTaxGenius/10-year-treasury-yield-at-40-on-123",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1345795619",
+    "https://en.wikipedia.org/w/index.php?oldid=1389230664"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "W6dc05df97d",
+    "W7246cbe7a8"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-10T22:13:44Z",
+   "inputs_sha256": "ac42275e91ae7e86e47f63c8d1dd950ca970d06f1d39cd13a0e9e1cf3176b293",
+   "market_id": "u8SqN2hqcl",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.252,
+   "rationale_sha256": "97730db4b8d63758e2d7709a46038a5ff3a560cc34c73e5d05fe32c1901cf724",
+   "sample_probabilities": [
+    0.32,
+    0.22,
+    0.2,
+    0.22,
+    0.3
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Jack1/bitcoin-below-25k-in-2026",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390507103",
+    "https://en.wikipedia.org/w/index.php?oldid=1390290868"
+   ]
+  }
+ ],
+ "prev_hash": "84c6f016d9cc840a9512fc88f9672dc19bfd3f05d6e02b97543f37b525bd1498",
+ "selection": {
+  "eligible": 33,
+  "excluded": {
+   "excluded tag": 7
+  },
+  "full_fetched": 40,
+  "open_candidates": 509
+ },
+ "skipped_markets": [],
+ "status": "ok"
+}
