@@ -1,0 +1,305 @@
+{
+ "calls_made": 50,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2026-12-11T22:54:29Z",
+ "date": "2026-12-11",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [
+    "W6fd5accebf"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-11T22:54:44Z",
+   "inputs_sha256": "4a75b32b4a81cdc2b84cbcacffda5896d71b89cd16294be2b0d916452e3ab7e4",
+   "market_id": "1jv1sbanlu",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.274,
+   "rationale_sha256": "476f4a3ec97699dd28bec645957f56bd7387ca9b0a66a4f8351798dd2523a352",
+   "sample_probabilities": [
+    0.27,
+    0.25,
+    0.35,
+    0.3,
+    0.2
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Peter1169/will-pornhub-offer-an-option-to-gen",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390091396",
+    "https://en.wikipedia.org/w/index.php?oldid=1389060530"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 1,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-11T22:56:08Z",
+   "inputs_sha256": "d3f7e1644192ab4c7e347dd578750bd79b8524b35cbb44e4e7ff28172a4c9ed0",
+   "market_id": "89EOt229S2",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.234,
+   "rationale_sha256": "9291c4ae48b9d4cc2fdac2861c43c1a1b257fc3f0f4b56167cc0bd9deee08d17",
+   "sample_probabilities": [
+    0.15,
+    0.2,
+    0.2,
+    0.5,
+    0.12
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/ProjectVictory/will-manifold-introduce-llmbased-sp",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1384730719",
+    "https://en.wikipedia.org/w/index.php?oldid=1391008944"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "W7246cbe7a8"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-11T22:57:48Z",
+   "inputs_sha256": "12778d7d02ae0ad089fb124065ab81e4006d295973218035d33c8748849fb542",
+   "market_id": "9lOnq0ANlR",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.54,
+   "rationale_sha256": "8945ea972657c1891e2515539fc869a6528c752c60b59781f7be01633abe996e",
+   "sample_probabilities": [
+    0.35,
+    0.45,
+    0.62,
+    0.68,
+    0.6
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Jack1/bitcoin-above-55k-before-the-end-of",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390507103",
+    "https://en.wikipedia.org/w/index.php?oldid=1390290868"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 5,
+   "category": "entertainment",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-11T22:59:28Z",
+   "inputs_sha256": "6f5bd55903933391c58b52262e813d27bc5ebd4c51b4531da30233bb23a885ac",
+   "market_id": "Egh5858OU0",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.5,
+   "rationale_sha256": "8bdc8c3437380193c27b9b32d99b32a664c988622b9a9633ee65a5db75e0ee4b",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/realTomBayes/nothing-ever-happens-2026",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1382454442",
+    "https://en.wikipedia.org/w/index.php?oldid=1390983014"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "W6dc05df97d",
+    "W7246cbe7a8"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-11T23:01:08Z",
+   "inputs_sha256": "cc014147763938c5d96c4c679493523fdd57dc48939c0cfddca0ce64bd6d65ed",
+   "market_id": "U55gtI0lnE",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.198,
+   "rationale_sha256": "e2995a4bd2ca43db437586fe473e9c6160337a4b3d44ab9581add75acb8d153d",
+   "sample_probabilities": [
+    0.22,
+    0.22,
+    0.25,
+    0.15,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/predyx_markets/bitcoin-150k-in-2026",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390507103",
+    "https://en.wikipedia.org/w/index.php?oldid=1390290868"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "science",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-11T23:02:49Z",
+   "inputs_sha256": "553143269c6dedc114eb37c6aa7ae6b360adeeaa89979e5a0ed851ec6c4c5926",
+   "market_id": "kgepdirkia",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.026,
+   "rationale_sha256": "e689d4b4310ed45ad0c9915d3d0f5325dea1dd1350d14036075458c15636a5e4",
+   "sample_probabilities": [
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.05
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/JuanPabloM/will-the-malaysia-airlines-flight-m",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390972271",
+    "https://en.wikipedia.org/w/index.php?oldid=1391017933"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-11T23:04:28Z",
+   "inputs_sha256": "438191c419b8d720341adffcc379f5307bf4e3ecd840519356e9a3cd63bde102",
+   "market_id": "llUthdEgZC",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.064,
+   "rationale_sha256": "1742440ccb82807f6959d4b27f0518d4c4d6e0122783968ddc1183168b28fafa",
+   "sample_probabilities": [
+    0.05,
+    0.05,
+    0.07,
+    0.08,
+    0.07
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Plant/5-millennium-prize-problems-solved",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1384834278",
+    "https://en.wikipedia.org/w/index.php?oldid=1254721673"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [
+    "Wbd0c26a520"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-11T23:06:08Z",
+   "inputs_sha256": "53dd6482c2d281ba6e4bc4ce05eaee854630bde3bfd360927bbe7e75b24f3aa0",
+   "market_id": "tyNgzgQQQc",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.172,
+   "rationale_sha256": "7eb303fa6272a775d4c676d59e12b202cb30ed94cfb480dd0d86bedb4d7cc988",
+   "sample_probabilities": [
+    0.07,
+    0.15,
+    0.22,
+    0.2,
+    0.22
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Ziddletwix/avengers-doomsday-breaks-the-record",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390935407",
+    "https://en.wikipedia.org/w/index.php?oldid=1389936297"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W74988d715a"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-11T23:07:49Z",
+   "inputs_sha256": "bc8c5765e74d3344f11834c45b1d4690503d262ac55d18fceebf76a353fb7ee8",
+   "market_id": "uNyRER0CpC",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.198,
+   "rationale_sha256": "f08d519edb2bc195360b5b2e1e391b3326d4715e988b4ee2836d8aeee0d1f511",
+   "sample_probabilities": [
+    0.22,
+    0.22,
+    0.25,
+    0.15,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/MingweiSamuel/will-waymos-driverless-robotaxi-ser-UqtsttI9lI",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390869789",
+    "https://en.wikipedia.org/w/index.php?oldid=1390980584"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "Wa151a2d263"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-11T23:09:28Z",
+   "inputs_sha256": "57d2e289ee15ae435f0310711debe30abda83135dc58b9028d8a355b20d5ff2b",
+   "market_id": "zOR968hdqP",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.138,
+   "rationale_sha256": "d9e3add61b4a2cd703e4c72c25c1db675fb2913f8df0dacc965c4cb5c88fdf85",
+   "sample_probabilities": [
+    0.12,
+    0.15,
+    0.12,
+    0.15,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/KTibow/will-openai-name-another-model-code",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390488720",
+    "https://en.wikipedia.org/w/index.php?oldid=1386604928"
+   ]
+  }
+ ],
+ "prev_hash": "27346b631db1d97fa8b94c8f7e8284e7ca2dbac65a4a590ae40176856ed07b58",
+ "selection": {
+  "eligible": 32,
+  "excluded": {
+   "excluded tag": 7,
+   "no category": 1
+  },
+  "full_fetched": 40,
+  "open_candidates": 498
+ },
+ "skipped_markets": [],
+ "status": "ok"
+}
