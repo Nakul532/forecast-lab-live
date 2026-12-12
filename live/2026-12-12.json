@@ -1,0 +1,307 @@
+{
+ "calls_made": 50,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2026-12-12T21:36:51Z",
+ "date": "2026-12-12",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": false,
+   "abstain_votes": 1,
+   "category": "entertainment",
+   "cited_ids": [
+    "Wa0b7f5ccc8"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-12T21:37:06Z",
+   "inputs_sha256": "fc07513a422d24fffce832b75cd8bc35d0248f21acef8f277f54d5fd67598e81",
+   "market_id": "49MrmJpc1O8ZHYu5lom5",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.128,
+   "rationale_sha256": "e4d5c59d8784baaf2cb70384a06f5d5cba1f98d464d332f496b613bd2fdcac02",
+   "sample_probabilities": [
+    0.05,
+    0.02,
+    0.02,
+    0.05,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/CryptoNeoLiberalist/is-kylie-jenner-pregnant-or-ever-be",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390365582",
+    "https://en.wikipedia.org/w/index.php?oldid=1390365602"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [
+    "W84412661c3",
+    "Wc087cf5b50"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-12T21:38:33Z",
+   "inputs_sha256": "a442d1fc57207a7ca9ac2d2164d8293930e89b8f4a7e66ceaf9c8a5969bdb1d7",
+   "market_id": "9LuUygAN6P",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.17,
+   "rationale_sha256": "24ad2e3e559574bddcf53dbae042331cba5ccf4ee2c9f57f0ea4c191dc9c984e",
+   "sample_probabilities": [
+    0.15,
+    0.2,
+    0.15,
+    0.2,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/herzog/will-youtube-begin-restricting-uplo-SUORU0pI6n",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391160569",
+    "https://en.wikipedia.org/w/index.php?oldid=1390953703"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "Wfee518063b"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-12T21:40:13Z",
+   "inputs_sha256": "431d483d215a4afa490264f53b2d2e74c2dc6cc3c56346693e63a1b23321af3e",
+   "market_id": "O5AnLNc9cC",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.072,
+   "rationale_sha256": "143d6f7942d027dd49b766898ca44c4e9e2eb2cd6a28bef23c7fddc91c74f25f",
+   "sample_probabilities": [
+    0.12,
+    0.07,
+    0.06,
+    0.04,
+    0.07
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Sketchy/will-an-ai-safety-tweet-get-1-milli",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391152905",
+    "https://en.wikipedia.org/w/index.php?oldid=1390449021"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W361f8637d0",
+    "W7061abdbe7"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-12T21:41:54Z",
+   "inputs_sha256": "ae474488f1c6d85d792831e979fa63530bb67d6a338fb99b00ebb0cb83815a16",
+   "market_id": "PZ5SndsLuq",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.856,
+   "rationale_sha256": "5c310ef02b59f2e3c46973dd52816f98a2820ee620a1de71a794a742ff7c3ca1",
+   "sample_probabilities": [
+    0.85,
+    0.86,
+    0.86,
+    0.85,
+    0.86
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/BooLightning/will-ai-continue-to-improve",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390961251",
+    "https://en.wikipedia.org/w/index.php?oldid=1390977972"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-12T21:43:33Z",
+   "inputs_sha256": "919b7bea972182860ad02b97a1d3aa274edd3a67f4fd6337b3be949430e7f4e9",
+   "market_id": "QzUAs02sP6",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.202,
+   "rationale_sha256": "bbb1bf8cde0365549ec1e1872b265185c7700db369d368b568d9026310be82d0",
+   "sample_probabilities": [
+    0.22,
+    0.12,
+    0.22,
+    0.25,
+    0.2
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/glassbottle/will-any-openai-models-be-restricte",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390488720",
+    "https://en.wikipedia.org/w/index.php?oldid=1390612167"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-12T21:45:13Z",
+   "inputs_sha256": "82ff5e975ca9837a0380eca1382da33241df7c8756a983594928109b59c81a74",
+   "market_id": "Rq0zZ6P56P",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.66,
+   "rationale_sha256": "5a3bb9f6cd18afc7fbc22f02afddbfbbea2c8d35c71e30809a875776d1f4ff78",
+   "sample_probabilities": [
+    0.78,
+    0.8,
+    0.12,
+    0.8,
+    0.8
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/vdb/will-apple-release-a-new-product-li",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390068317",
+    "https://en.wikipedia.org/w/index.php?oldid=1391095341"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W04acb53ba2"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-12T21:46:53Z",
+   "inputs_sha256": "6ff8c15babcec9d3b8ee1274e502b8d63e9b8cff830484f0dd228a685ab8430f",
+   "market_id": "lyynlc5t8g",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.34,
+   "rationale_sha256": "2dfb762112a9395b2b9897c9b6071ab06b39b1274defedac5a5f96ef97a24e9a",
+   "sample_probabilities": [
+    0.33,
+    0.35,
+    0.55,
+    0.25,
+    0.22
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/dbohdan/will-qwen-be-the-top-small-open-mod",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391137372",
+    "https://en.wikipedia.org/w/index.php?oldid=1391127142"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 5,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-12T21:48:34Z",
+   "inputs_sha256": "eb0027ae6da7729075efccfbbeda41beb1a5fd8e5e08fbc95c3477e62c8c2066",
+   "market_id": "ngN8cULCyO",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.5,
+   "rationale_sha256": "a0d81dd9631cb61cec7a4112e654d9d1df93a80b8f4e38222ab83f1d27990fe8",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/SG/will-mnx-hit-100m-in-volume-2026",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390398585",
+    "https://en.wikipedia.org/w/index.php?oldid=1386905236"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "Wd62eeab0b3",
+    "Web9163e9b4"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-12T21:50:13Z",
+   "inputs_sha256": "2bad1201835a7043a445e507a6bcc27b55f98534bd3dd2d161da136cbcbfa1c8",
+   "market_id": "uMJ1ApMU1goMeQMoPjoY",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.37,
+   "rationale_sha256": "0921b42891e4e8e26e480c7e89b2bb7332772fe22ad3ed9cd8d1c592f97b0809",
+   "sample_probabilities": [
+    0.45,
+    0.15,
+    0.15,
+    0.35,
+    0.75
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/jack/us-officially-enter-a-recession-in",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1385964358",
+    "https://en.wikipedia.org/w/index.php?oldid=1388445947"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 5,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-12T21:51:54Z",
+   "inputs_sha256": "a56a5ad61f5623e24f744d632b7d3be496542f262a0fdb3eeebe22a12a5b6980",
+   "market_id": "yzI5dU5qsq",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.5,
+   "rationale_sha256": "f9cfef55bebf02cb7a72529d6481db7842f1f358441755b7cc74b2b31cc58e2c",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/jellywastaken/will-my-alltime-profit-exceed-10000",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1374943368",
+    "https://en.wikipedia.org/w/index.php?oldid=1390721312"
+   ]
+  }
+ ],
+ "prev_hash": "c86346b1bfd6a67c5a1eb717040406916f42d9f3612567e02ebfbbfc78e9e495",
+ "selection": {
+  "eligible": 33,
+  "excluded": {
+   "excluded tag": 4,
+   "no category": 3
+  },
+  "full_fetched": 40,
+  "open_candidates": 491
+ },
+ "skipped_markets": [],
+ "status": "ok"
+}
