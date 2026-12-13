@@ -1,0 +1,298 @@
+{
+ "calls_made": 50,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2026-12-13T20:56:42Z",
+ "date": "2026-12-13",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W8ecb025325"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-13T20:56:58Z",
+   "inputs_sha256": "d68beea43de933460cfb589e6c89761ee6d75d5852a439fdc7fe320d66e5898b",
+   "market_id": "IlAN5s8ZA2",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.02,
+   "rationale_sha256": "fa9b3a91867c406dba326c8fd07503e63330e3f4d6ba3eddaba36b935b66557d",
+   "sample_probabilities": [
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/lxgr/will-anyone-know-the-factors-to-my",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391288298",
+    "https://en.wikipedia.org/w/index.php?oldid=1388594102"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "Wdc5fab17db"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-13T20:58:22Z",
+   "inputs_sha256": "bd0b047bab3b2c1d06c6807ed57a85de3a86973857bcf85bc0af34a532251fea",
+   "market_id": "SZ02Zds0cl",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.264,
+   "rationale_sha256": "cefdd57c9e944d860fb7082d78df07ebc68824fb80e4efbff07c415f08600304",
+   "sample_probabilities": [
+    0.12,
+    0.25,
+    0.25,
+    0.25,
+    0.45
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Jack1/sp500-closes-above-7300-at-end-of-y",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1388016766",
+    "https://en.wikipedia.org/w/index.php?oldid=1384826317"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 1,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-13T21:00:02Z",
+   "inputs_sha256": "0a9998d5e064a3643e879ba65eb0653b79b9cb3c51a0c27f1279cf13e1d018db",
+   "market_id": "cZqE66AhN0",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.01,
+   "rationale_sha256": "e923ebe884490eed4b96bf842095d1c2bf15b29fd5ec250f5b85b0147ecbb9ad",
+   "sample_probabilities": [
+    0.01,
+    0.01,
+    0.01,
+    0.01,
+    0.01
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/jim/will-the-sp-500-reach-1000000-by-eo",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390394583",
+    "https://en.wikipedia.org/w/index.php?oldid=1384730719"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-13T21:01:42Z",
+   "inputs_sha256": "68f33e8f161367cf5fdd24908bf346dd3f4426b05004cd94a793d4a5ed92b247",
+   "market_id": "dA9Qhstnz0",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.132,
+   "rationale_sha256": "99c686508384cbe3f01e5f80e3ad69c1cac0063b8798edb8df77627f07ce9b24",
+   "sample_probabilities": [
+    0.12,
+    0.15,
+    0.12,
+    0.12,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/HenriThunberg/2-details-of-ssis-research-and-tech",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1315643237",
+    "https://en.wikipedia.org/w/index.php?oldid=1389495689"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "science",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-13T21:03:22Z",
+   "inputs_sha256": "df8c93d87b908b2aff69bacb9de1745cc7cb3d5e37b1e8d981452612e5886c3e",
+   "market_id": "hnzy6pqlNZ",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.374,
+   "rationale_sha256": "c2ae9256496859dba2cf902218b1bfcf031b6599d1b010900ac36e431ee364be",
+   "sample_probabilities": [
+    0.55,
+    0.25,
+    0.27,
+    0.35,
+    0.45
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/MikhailTal/ev-powered-by-catls-naxtra-sodiumio",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391131898",
+    "https://en.wikipedia.org/w/index.php?oldid=1390956298"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-13T21:05:02Z",
+   "inputs_sha256": "1031f408dc82e0b1792598b7e835d25df8eb641b56da96f8692e9f350c186928",
+   "market_id": "hy85P008ny",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.194,
+   "rationale_sha256": "7952f2f31f187ce643c53db5a3bfc694120a2ee28a99b1c918108ab67c0179fe",
+   "sample_probabilities": [
+    0.15,
+    0.2,
+    0.22,
+    0.2,
+    0.2
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/JaundicedBaboon/will-claude-5-sonnet-exceed-85-on-s",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391327192",
+    "https://en.wikipedia.org/w/index.php?oldid=1390384281"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-13T21:06:42Z",
+   "inputs_sha256": "d597eeb1217599df4800b48f4801ca5b581f94689736c715c0334582d55aa58e",
+   "market_id": "s1sb2v5t9m",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.064,
+   "rationale_sha256": "316895faf6846349da2e787d53b7e5ce3605e0505b56d6523862f3846ad9316a",
+   "sample_probabilities": [
+    0.05,
+    0.12,
+    0.05,
+    0.05,
+    0.05
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/pluffASMR/will-mrbeast-jimmy-donaldson-be-con",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390448655",
+    "https://en.wikipedia.org/w/index.php?oldid=1389853586"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 4,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-13T21:08:22Z",
+   "inputs_sha256": "6625ad32a775b7685d81c3b83bb0acc83d41d72182fc620ace32a35ee9f4b8b7",
+   "market_id": "sn5huSc8Od",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.41,
+   "rationale_sha256": "eea639025433bbd4131ecc01ba38612a11e8873578f1b9297bf19ac28a96f4f5",
+   "sample_probabilities": [
+    0.5,
+    0.05,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/jim/ai-time-horizon-of-20-hours-by-janu",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390884422",
+    "https://en.wikipedia.org/w/index.php?oldid=1389178611"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "Wa75df4da81"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-13T21:10:02Z",
+   "inputs_sha256": "6a949fcd807e40220e2b6d5836ee057d92188a7ff999fe9a88c4a88f69573d45",
+   "market_id": "uSqpPpPI8E",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.82,
+   "rationale_sha256": "c2d7abb3ef1e2889a8e9c2744c4c0f38044c2c635757ba12f5e659e2b44fcf40",
+   "sample_probabilities": [
+    0.78,
+    0.82,
+    0.8,
+    0.85,
+    0.85
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/AdamBraff/will-dan-ariely-be-employed-as-a-te",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1385718824",
+    "https://en.wikipedia.org/w/index.php?oldid=1389369654"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 4,
+   "category": "entertainment",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-13T21:11:42Z",
+   "inputs_sha256": "3d8b5d9e4286d9ab25fa2881f4013e9722be3cbba46c9dac00ca1f6e9fa2fdf0",
+   "market_id": "uyczEh8yAh",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.41,
+   "rationale_sha256": "db14e1e3133ef46ddfd6fcc1e803b9fe52efddb6ea70e981f9d639aedb82e264",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.05
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Jack1/the-fate-of-ophelia-over-2b-spotify",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1374090730",
+    "https://en.wikipedia.org/w/index.php?oldid=1387518072"
+   ]
+  }
+ ],
+ "prev_hash": "75956515a4a903909ab82eb51e227a9a14f1ca0ff950b86f03780c2bb8ff53a9",
+ "selection": {
+  "eligible": 35,
+  "excluded": {
+   "excluded tag": 4,
+   "no category": 1
+  },
+  "full_fetched": 40,
+  "open_candidates": 478
+ },
+ "skipped_markets": [],
+ "status": "ok"
+}
