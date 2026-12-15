@@ -1,0 +1,297 @@
+{
+ "calls_made": 50,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2026-12-15T00:37:42Z",
+ "date": "2026-12-15",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": true,
+   "abstain_votes": 3,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-15T00:38:04Z",
+   "inputs_sha256": "649f0b44ac89b71cda2588095fd365509f6037e4b5aaa6f045a6b08c4fb5c4c6",
+   "market_id": "2SgdUscCyZ",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.54,
+   "rationale_sha256": "aaa759a71e50fb353aacfdff92c61bcab59ce3f32ab4d961b0f2e791781e877f",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.65,
+    0.5,
+    0.55
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Bayesian/will-the-postapril-2026-frontier-mo",
+   "wikipedia_revisions": []
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W2ad0208a75",
+    "W31d1e921f3"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-15T00:39:27Z",
+   "inputs_sha256": "3926e6d0c477973e8bbd6284dd42f5286471613fde493b36d4d2dc2b3c8cbc8c",
+   "market_id": "88dt9y6Rh6",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.388,
+   "rationale_sha256": "d47f093e1312475cce861ef2ce07cbb2f23b85fa8de6577bb2339a1a9ea819a5",
+   "sample_probabilities": [
+    0.32,
+    0.62,
+    0.35,
+    0.35,
+    0.3
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/JimMcMillan/will-openai-close-its-first-day-of",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391515806",
+    "https://en.wikipedia.org/w/index.php?oldid=1390657878"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 5,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-15T00:41:07Z",
+   "inputs_sha256": "05cc0d0e6ea36d1e6d5986f2726975bb4ff61b0ad3128e980894066adb910fde",
+   "market_id": "AOCZR8QZNN",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.5,
+   "rationale_sha256": "bda92951613b13b9ac787ff93203a9c6dc3b868cdd8a240137640d80db14f013",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Interrobang/opus-4-revived-by-eoy-2026",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1388661235",
+    "https://en.wikipedia.org/w/index.php?oldid=1389427849"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-15T00:42:47Z",
+   "inputs_sha256": "c4189edeb021dc5e632a74050496325d9d5cf0dd741217dbb3cc5b82b09a7e10",
+   "market_id": "D4a05a9a28",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.224,
+   "rationale_sha256": "d0c951275b44bfc5b4b0535f928a1a448cc31c7ab105d01dbb6a5e4c9551051a",
+   "sample_probabilities": [
+    0.25,
+    0.15,
+    0.15,
+    0.35,
+    0.22
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/JasonMendoza2008/acx-2026-will-the-sp-500-close-abov-yuqRzuOOuL",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390394583",
+    "https://en.wikipedia.org/w/index.php?oldid=1390750019"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 4,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-15T00:44:27Z",
+   "inputs_sha256": "f8a55af427509aa07e3620fecdc46ad4b82237020f09605053b09d7b87cdaba0",
+   "market_id": "QRpZ5sN6uh",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.41,
+   "rationale_sha256": "16a0f78396ff8e77a925c51df6883d816c2e13b4d3a4e997a52e25b21d58154e",
+   "sample_probabilities": [
+    0.05,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/sama/will-qcom-stock-reach-300-by-the-en",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391473389",
+    "https://en.wikipedia.org/w/index.php?oldid=1391196585"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 1,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-15T00:46:07Z",
+   "inputs_sha256": "a54a78f69e7ad411aa79cc17c713252258d0c2680ad41ce4d4fb879e6eecc3ba",
+   "market_id": "US5qOI686S",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.424,
+   "rationale_sha256": "03c00db2822676254c7c050c02a73a82896bb41d89c1172ad25cc0d4b4aafab3",
+   "sample_probabilities": [
+    0.32,
+    0.45,
+    0.4,
+    0.5,
+    0.45
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/SeekingEternity/will-tsla-outperform-the-sp-500-in",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390394583",
+    "https://en.wikipedia.org/w/index.php?oldid=1390039731"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-15T00:47:47Z",
+   "inputs_sha256": "8ab3be0e1a8a4a4b417b8e65a4cecb5dbd78c842fa40d3299de9a21dead11d20",
+   "market_id": "cyZsUE5Atq",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.138,
+   "rationale_sha256": "222bb0650118c4b581f1e8743e5f85bc5e3fb6d80d3b240949c20258d33a4215",
+   "sample_probabilities": [
+    0.15,
+    0.12,
+    0.15,
+    0.12,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Bayesian/will-subquadratic-s-subq-breakthrou",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1387512544",
+    "https://en.wikipedia.org/w/index.php?oldid=1389922495"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "finance",
+   "cited_ids": [
+    "W15f902c393"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-15T00:49:27Z",
+   "inputs_sha256": "ef3712ecfe95b85ae9e00c858dc749ad5ef064c6af179ad3b6e9f1145e3d3079",
+   "market_id": "e2lruM2HqijixHqZIY7E",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.192,
+   "rationale_sha256": "93f9c5d49f8a6cbf2f47cc6db0439cf5659cb7216f0c804d58b36e7c50483ace",
+   "sample_probabilities": [
+    0.12,
+    0.2,
+    0.25,
+    0.07,
+    0.32
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/NexVeridian/will-tesla-tsla-stock-price-be-abov",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390981437",
+    "https://en.wikipedia.org/w/index.php?oldid=1391063504"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [
+    "W43b3214786",
+    "W8db3021800"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-15T00:51:07Z",
+   "inputs_sha256": "302477c547714b963f3e284cf3964909ed60590001647e0d8421298afb878bb8",
+   "market_id": "pUzZUtPzUn",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.128,
+   "rationale_sha256": "4d8554e9d446737431db7f37f507c5a04d958950201a4632922207c6dc3d5444",
+   "sample_probabilities": [
+    0.15,
+    0.12,
+    0.15,
+    0.07,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/boring/will-a-film-containing-aigenerated",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391129426",
+    "https://en.wikipedia.org/w/index.php?oldid=1391463397"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 4,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-15T00:52:47Z",
+   "inputs_sha256": "bf22d89b0b5e81b78adfc9bee3a9c3d37d45e701f03b5dfc4298dc380caf4a97",
+   "market_id": "qIAy8qONpq",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.44,
+   "rationale_sha256": "4fff1d1052b6b451c726fde79b30b87e8189627f7a0d6dcad080f1a8010b3aef",
+   "sample_probabilities": [
+    0.5,
+    0.2,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Bayesian/has-roon-left-openai",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391515806",
+    "https://en.wikipedia.org/w/index.php?oldid=1390970965"
+   ]
+  }
+ ],
+ "prev_hash": "8e8598bb6f4f07bb9c7cbd99d8444184e42f70399fd15dbb447fe93244f79641",
+ "selection": {
+  "eligible": 32,
+  "excluded": {
+   "excluded tag": 7,
+   "no category": 1
+  },
+  "full_fetched": 40,
+  "open_candidates": 469
+ },
+ "skipped_markets": [],
+ "status": "ok"
+}
