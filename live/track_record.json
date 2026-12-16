@@ -1,6 +1,6 @@
 {
  "caveat": "Manifold is play money (mana). Aggregates only; no Manifold prices or question text are published here.",
- "updated_at": "2026-12-16T02:51:18Z",
+ "updated_at": "2026-12-16T17:50:22Z",
  "primary": "pool (w = 0.38 on AI-blind, logit; market alone where the AI abstains) vs market price at t, paired bootstrap 95% interval; the pool beats the market only if the interval is entirely below 0",
  "forecasts_total": 110,
  "still_open": 109,
