@@ -1,0 +1,304 @@
+{
+ "calls_made": 50,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2026-12-16T01:55:23Z",
+ "date": "2026-12-16",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-16T01:55:42Z",
+   "inputs_sha256": "1c07c3070e250e20a6caeec48a9aeb0e4a333b9d6e56919fea9b0f3b31867d0d",
+   "market_id": "0ychnQhRSn",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.174,
+   "rationale_sha256": "3b3e78b82d704c6b95fa643ee6d0c410c1eeb88bbea4e27b448c9a9873ab7c00",
+   "sample_probabilities": [
+    0.2,
+    0.22,
+    0.15,
+    0.15,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/scarlettx/will-china-deploy-domestic-euv-sub7",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391547058",
+    "https://en.wikipedia.org/w/index.php?oldid=1390499676"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 4,
+   "category": "entertainment",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-16T01:57:05Z",
+   "inputs_sha256": "e25e245409da3e30204a1560da7c20ab70841d9632a075327ca2f46758430707",
+   "market_id": "6t4c61cm43",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.43,
+   "rationale_sha256": "dc2408c75f11c4ab2927c2cc12dd47c4753cdfc83480f391117d7d7712ade0e1",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.15,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/MattF/will-gwern-publish-a-standalone-boo",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1368350744",
+    "https://en.wikipedia.org/w/index.php?oldid=1390455277"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "W7246cbe7a8",
+    "W85f22da9c1"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-16T01:58:45Z",
+   "inputs_sha256": "7b59ea671eb64ac9198031518c7dec523626ec8209402c59f11d028b4f43afbe",
+   "market_id": "CO0N90hQdd",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.444,
+   "rationale_sha256": "b03e347b72e873c2d254c82a740155baf6f6687249cafdda89872200fc63dcd4",
+   "sample_probabilities": [
+    0.35,
+    0.35,
+    0.85,
+    0.35,
+    0.32
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/PhamThanhat/will-bitcoin-exceed-100000-before-d",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391263927",
+    "https://en.wikipedia.org/w/index.php?oldid=1390290868"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 1,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-16T02:00:25Z",
+   "inputs_sha256": "38baf82c3341667b814f2a6ee3d7c087b69f157cccf0268038489b69dfaf56bb",
+   "market_id": "CZ9ZnS002L",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.16,
+   "rationale_sha256": "4e99398fe5d46b7d0faf26fb1811018ec25bdbce1dac6810bbb770396ea802c4",
+   "sample_probabilities": [
+    0.15,
+    0.15,
+    0.15,
+    0.2,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/MaxHarms/will-nectome-have-a-legally-separat",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391436040",
+    "https://en.wikipedia.org/w/index.php?oldid=1391271600"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-16T02:02:05Z",
+   "inputs_sha256": "a0aa0f7b09173c63ec92d8ac58fbd638932a46d4d32c590c10aff30f1ad46820",
+   "market_id": "ItuUq2L5lc",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.15,
+   "rationale_sha256": "9e573b315d5dc58d011c3504a738046b650c7b207757623d722702157b0258f0",
+   "sample_probabilities": [
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/jim/will-alphabet-divest-from-anthropic",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389537213",
+    "https://en.wikipedia.org/w/index.php?oldid=1391727885"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "Web9163e9b4"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-16T02:03:45Z",
+   "inputs_sha256": "24db18741b5ff0073cfcc0a2196f66b0a32651498e4fb59a142fbca805d805d1",
+   "market_id": "c50R56syhZ",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.362,
+   "rationale_sha256": "8e3f5fde8464925034b81dbab8a5b6dbd31eb78acd29491688cdb97c2949494f",
+   "sample_probabilities": [
+    0.3,
+    0.42,
+    0.32,
+    0.42,
+    0.35
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/CalibratedGhosts/will-the-us-enter-a-recession-in-20",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1387553308",
+    "https://en.wikipedia.org/w/index.php?oldid=1388445947"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-16T02:05:25Z",
+   "inputs_sha256": "a9afb1c09902a06670dcfa73a69204e622a3784d743604ab57a90508ad145d17",
+   "market_id": "cUzRQAgN9d",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.65,
+   "rationale_sha256": "4e4d2cdce6adf8f54d920c6b355dd6fcd1cf690a137907a046d91a499215e28e",
+   "sample_probabilities": [
+    0.65,
+    0.65,
+    0.65,
+    0.65,
+    0.65
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/HenriThunberg/8-ai-a-central-issue-in-the-2026-us",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391718825",
+    "https://en.wikipedia.org/w/index.php?oldid=1391559626"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [
+    "We33f6c9da7"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-16T02:07:05Z",
+   "inputs_sha256": "702d52f2fc9f7df0ef6106a009b38fe60dccb3da9da86b9cf302a76a1676bcc9",
+   "market_id": "jsLytLf0UKH6snZyMgqv",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.524,
+   "rationale_sha256": "488348d884fed18fa2e4b8cf2de3624a629129575a7ccf639904d871c0b18fb2",
+   "sample_probabilities": [
+    0.62,
+    0.78,
+    0.42,
+    0.15,
+    0.65
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Tripping/will-the-one-piece-manga-reach-over",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390029644",
+    "https://en.wikipedia.org/w/index.php?oldid=1388382668"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "science",
+   "cited_ids": [
+    "Wfabac534a1"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-16T02:08:45Z",
+   "inputs_sha256": "31afe777d933041b6f1350ad71cea9a2a3493850e09e1c8418188c5e93b0a0df",
+   "market_id": "unuOI0ldu5",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.144,
+   "rationale_sha256": "4f050d57c6d1b56650a76d47dd85f42ee48a8767b5d3fb0275b46b844e3c0b36",
+   "sample_probabilities": [
+    0.15,
+    0.15,
+    0.12,
+    0.15,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/FranklinBaldo/will-dr-beatriz-villarroels-aligned",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1387697419",
+    "https://en.wikipedia.org/w/index.php?oldid=1390338952"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W04650c6b78",
+    "Wa000a7355a"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-16T02:10:25Z",
+   "inputs_sha256": "ac8619f86e7d7c124f57a7fcedf1920b3964a2c4a68f1a74b46b8d3bf2886de6",
+   "market_id": "zhsZP2gQ8Q",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.454,
+   "rationale_sha256": "a31f9313b9ad65f1b4690b60e00318abebde82d572ac2476a6f80390bf68370a",
+   "sample_probabilities": [
+    0.6,
+    0.6,
+    0.45,
+    0.42,
+    0.2
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/HenriThunberg/5-depreciation-schedules-become-cri",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1386082495",
+    "https://en.wikipedia.org/w/index.php?oldid=1391373089"
+   ]
+  }
+ ],
+ "prev_hash": "404c18108d6b6a83f3d3a8130a25082dc4c3dc79e567bd6aaffd29b30d93adbe",
+ "selection": {
+  "eligible": 35,
+  "excluded": {
+   "excluded tag": 4,
+   "no category": 1
+  },
+  "full_fetched": 40,
+  "open_candidates": 456
+ },
+ "skipped_markets": [],
+ "status": "ok"
+}
