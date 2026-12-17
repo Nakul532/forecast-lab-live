@@ -1,0 +1,301 @@
+{
+ "calls_made": 50,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2026-12-17T12:25:09Z",
+ "date": "2026-12-17",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": true,
+   "abstain_votes": 4,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-17T12:25:30Z",
+   "inputs_sha256": "e8e9593dcc03ffb187307d24812664e054a8785b0d09949e6067afdaa57507db",
+   "market_id": "0ApONt0P5c",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.32,
+   "rationale_sha256": "37c0ba38d8ddbf2b7be0d5c73e8b08058386e18feabd4d567d46e4452e83f000",
+   "sample_probabilities": [
+    0.05,
+    0.05,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/xTimeCrystal/will-ben-yan-experience-ai-psychosi",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389910769",
+    "https://en.wikipedia.org/w/index.php?oldid=1390278996"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "W1d90667400",
+    "W2afed2d66d"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-17T12:26:59Z",
+   "inputs_sha256": "b8a0b11d96dc9a970b8f702ecfbafe0d341612d642decaacb9cc7217d8b63542",
+   "market_id": "6FQW9DSCHLCXAfpDHRZC",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.702,
+   "rationale_sha256": "19c849874d40873a577fddfdbdf36d33a2aedb74307c85c4ec6472ef527ddb8e",
+   "sample_probabilities": [
+    0.72,
+    0.7,
+    0.72,
+    0.65,
+    0.72
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/mariopasquato/llms-widely-used-in-economics-model",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391701782",
+    "https://en.wikipedia.org/w/index.php?oldid=1391262618"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-17T12:28:39Z",
+   "inputs_sha256": "50b1c8bc5c6f547ad19011a527b5c241abcf6b7ca5861c04d8faa0b311917d3b",
+   "market_id": "9c2qggqdR9",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.388,
+   "rationale_sha256": "16ed6d9ade0cec237b3a813e4c9d6b3441c4bc906155f0a01d0388560894d3c6",
+   "sample_probabilities": [
+    0.4,
+    0.35,
+    0.42,
+    0.35,
+    0.42
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/HenriThunberg/9-one-of-the-large-global-pharma-co",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390631451",
+    "https://en.wikipedia.org/w/index.php?oldid=1391190026"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 5,
+   "category": "finance",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-17T12:30:19Z",
+   "inputs_sha256": "775eb99402835093203fe7002491822abfc66083b3a6e47dd86ff6992de875ff",
+   "market_id": "EldUPNZLPd",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.5,
+   "rationale_sha256": "260e7795422b88114a6f849eb6d3afef27339466b1a273d3c878431482170249",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/ManifoldMarketer/will-i-get-my-money-back-from-the-c",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391659238",
+    "https://en.wikipedia.org/w/index.php?oldid=1389379448"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "W53d5470063"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-17T12:31:59Z",
+   "inputs_sha256": "b028c15b21f3f4586d0f0d7f5660662e3551aa2c0800811478bba760d079415b",
+   "market_id": "cA5SuRzgPN",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.12,
+   "rationale_sha256": "ba814ebcafb34ce4e4818f6fc83110feafa41672cac832009fca56a37a8c8343",
+   "sample_probabilities": [
+    0.12,
+    0.12,
+    0.12,
+    0.12,
+    0.12
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/MicropredictionnEzNp/jamie-dimon-to-mention-prediction-m",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391118914",
+    "https://en.wikipedia.org/w/index.php?oldid=1391551516"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 4,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-17T12:33:39Z",
+   "inputs_sha256": "2bf7d9e86f1e3f735460d852985d6cc81c661f38b3f3cb0d141c74f1fcbaef8e",
+   "market_id": "gp28ZcLNhy",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.174,
+   "rationale_sha256": "c5217bc5c37ce38e3407416b5c9825bf5939ff4b73d7b2a051eda9ebd7846e2e",
+   "sample_probabilities": [
+    0.05,
+    0.15,
+    0.12,
+    0.05,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Bayesian/will-at-least-one-of-my-4-chatgpt-a",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1384730719"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [
+    "Wa8aec34527"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-17T12:35:19Z",
+   "inputs_sha256": "5586b3e41222b94525dd08de15f87db796fff35f0a21ec48ecac39303a41481c",
+   "market_id": "hlydRudyAP",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.132,
+   "rationale_sha256": "0c2a11e0de37dbdbf0b37e88fe7e69cb10a8fcbf69aa99ad3273ef288aef5c3c",
+   "sample_probabilities": [
+    0.12,
+    0.15,
+    0.15,
+    0.12,
+    0.12
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Drifting/rihanna-scores-a-billboard-number-1",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391380967",
+    "https://en.wikipedia.org/w/index.php?oldid=1391897218"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [
+    "Wd46da00498",
+    "We4386f651c"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-17T12:36:59Z",
+   "inputs_sha256": "6110565276b04d694fd21fa38e7b2eb9524c305930225616852d3e32c85928ee",
+   "market_id": "k80g1g6tzq",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.054,
+   "rationale_sha256": "0af2059fe85ec298d20352c0906466ef72b28bb73aeb5cf52e5638e136db5182",
+   "sample_probabilities": [
+    0.05,
+    0.05,
+    0.02,
+    0.03,
+    0.12
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/V4D0NTH8/will-oda-add-a-capitan-jack-sparrow",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391368712",
+    "https://en.wikipedia.org/w/index.php?oldid=1391991064"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 2,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-17T12:38:39Z",
+   "inputs_sha256": "e0d07e2c6f8530799ffd259a963f0d4a0e19202d8053d81f5da6d9ab7ff5cbd0",
+   "market_id": "nqdLcA0ZE8",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.244,
+   "rationale_sha256": "5773a4fc8a2d04ab8aa70fbfa72a54fa79df7f267bc40df25e5aae2b3bd33747",
+   "sample_probabilities": [
+    0.2,
+    0.15,
+    0.22,
+    0.5,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Bayesian/will-the-metr-ai-coding-uplift-mark",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391552411",
+    "https://en.wikipedia.org/w/index.php?oldid=1389309156"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-17T12:40:20Z",
+   "inputs_sha256": "86449b3ec613d8d3117f7fed4ed87acb568f4fe80facef73b55ef857284373b7",
+   "market_id": "sdstsuZcss",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.132,
+   "rationale_sha256": "0a5ba5aa9f3401ba2190f6805f486f2464bcb4d925cd3c552de2fc5297afde6a",
+   "sample_probabilities": [
+    0.15,
+    0.12,
+    0.12,
+    0.12,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/vdb/will-ai-be-charged-with-a-crime-bef",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391528947",
+    "https://en.wikipedia.org/w/index.php?oldid=1391453571"
+   ]
+  }
+ ],
+ "prev_hash": "c4415aaffa0e8d3a5c30ff62305f79dffd839801210920ff6769480446f14661",
+ "selection": {
+  "eligible": 33,
+  "excluded": {
+   "excluded tag": 6,
+   "no category": 1
+  },
+  "full_fetched": 40,
+  "open_candidates": 448
+ },
+ "skipped_markets": [],
+ "status": "ok"
+}
