@@ -1,0 +1,302 @@
+{
+ "calls_made": 50,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2026-12-18T11:59:57Z",
+ "date": "2026-12-18",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": false,
+   "abstain_votes": 2,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-18T12:00:17Z",
+   "inputs_sha256": "89deaf653093f80b4b9c561f1510cdf93e4275ed688d5a40156b539744c67cbf",
+   "market_id": "0tE26608Py",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.148,
+   "rationale_sha256": "51818f127f4cfa1a538d525d8a34186c69c61d14be8e39a32f96e73f3f983e49",
+   "sample_probabilities": [
+    0.15,
+    0.15,
+    0.01,
+    0.01,
+    0.42
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/apol/will-bitcoin-rise-to-105k-before-th",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1368425179",
+    "https://en.wikipedia.org/w/index.php?oldid=1391516706"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W8730960641"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-18T12:01:41Z",
+   "inputs_sha256": "ae5ea653d7bb6315536bbf3c8afe87ffab783e75411b0b0f8974f2bbd1da873d",
+   "market_id": "2SuL6tC6y8",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.138,
+   "rationale_sha256": "7ce1e1490caa57d23dd402257c9f7e093da147b4f46ae1632918d4a3b1102441",
+   "sample_probabilities": [
+    0.12,
+    0.15,
+    0.15,
+    0.15,
+    0.12
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/BenAybar/will-any-model-at-least-as-good-as-qzn2sLyP2C",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391430878",
+    "https://en.wikipedia.org/w/index.php?oldid=1388597032"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-18T12:03:22Z",
+   "inputs_sha256": "f9ac6c00a1e028a8899f2b79b0c1605fa45eba8d2f47043cb359706a60449988",
+   "market_id": "9U6EnL0ntA",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.15,
+   "rationale_sha256": "875d98ac923325f67146467630aa29b1371209606d7bfac6d058562d9e5b4693",
+   "sample_probabilities": [
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/kamn/will-there-be-a-symbolic-ai-that-co",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391584966",
+    "https://en.wikipedia.org/w/index.php?oldid=1392015350"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W6d0ac28109"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-18T12:05:01Z",
+   "inputs_sha256": "e4c4c94330c0258391419d040c1b3951d84fc19e025386a194a1264e28ec36db",
+   "market_id": "Nu06UuszZE",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.398,
+   "rationale_sha256": "8cc65e242d3fa2088871babea1146bc47e34588801e30529270b38ec7b636c94",
+   "sample_probabilities": [
+    0.32,
+    0.35,
+    0.42,
+    0.35,
+    0.55
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/JaundicedBaboon/anthropic-has-a-profitable-quarter",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392167126",
+    "https://en.wikipedia.org/w/index.php?oldid=1391898530"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "science",
+   "cited_ids": [
+    "W35348ba08d",
+    "W3f457f1958"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-18T12:06:41Z",
+   "inputs_sha256": "297bc7a549a142cd2a5d96bb69b01c07170b34e4a73f135ed11f2f712ceaf215",
+   "market_id": "PtlNIyQ8Nh",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.572,
+   "rationale_sha256": "2c2e9b1b17a9401dcdf0fc65ddae1c9f1a85ddfe6aea74738ca38ed0354825ba",
+   "sample_probabilities": [
+    0.32,
+    0.62,
+    0.65,
+    0.62,
+    0.65
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/McLovin/500-trillion-digits-of-pi-calculate",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1386464036",
+    "https://en.wikipedia.org/w/index.php?oldid=1379689639"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "W76d2f7480f"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-18T12:08:22Z",
+   "inputs_sha256": "da56515e208c736a6848f082e8c3194b40b49f7fa54c94b7550da0a6965127dd",
+   "market_id": "j43cDqW6GgkUm1KZrThg",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.122,
+   "rationale_sha256": "b2801be17a2c8ac878b505fd59a18e733adf7ec3f11f6b5995ccefcdef7feed9",
+   "sample_probabilities": [
+    0.15,
+    0.07,
+    0.12,
+    0.15,
+    0.12
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/case/will-a-big-mac-cost-more-than-10-in-f520144387f9",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1387451100"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-18T12:10:01Z",
+   "inputs_sha256": "a72cb31c6db1eeb15e72dc40979327b210be9edc0055e9a5024459db74193d4a",
+   "market_id": "ncpOyIQALs",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.6,
+   "rationale_sha256": "21ada9830b2ebcb8f4d930a0d1dacfd9f1bbca0c5a70357666fa7ae51b1a2724",
+   "sample_probabilities": [
+    0.7,
+    0.65,
+    0.6,
+    0.35,
+    0.7
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/10thOfficial/will-there-be-a-special-guest-at-th-OUUhnqgSdR",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392095627",
+    "https://en.wikipedia.org/w/index.php?oldid=1392129717"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-18T12:11:41Z",
+   "inputs_sha256": "12f72625a9f820e42291725e05cd86970030f358d923ccb5cec28c6d547c12ad",
+   "market_id": "nuUACuCLud",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.144,
+   "rationale_sha256": "c2c02dcc7d32066f5fd0c67891bd5a69b881940d8df4b2dd505ae1814444a467",
+   "sample_probabilities": [
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.12
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/RS/will-baidu-driverless-cars-be-avail",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392092220",
+    "https://en.wikipedia.org/w/index.php?oldid=1391340346"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-18T12:13:21Z",
+   "inputs_sha256": "8078bf823d9bb70d14bcc1d789fc52ddfe79f38e26aa7d035450754db6ae2e9c",
+   "market_id": "sscN6Ccy2Q",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.056,
+   "rationale_sha256": "5646fbf4274697f1ddb74a026e0fb1649ca4147158f91d4a28366afbef508cdd",
+   "sample_probabilities": [
+    0.07,
+    0.07,
+    0.04,
+    0.05,
+    0.05
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/theman/will-tesla-and-spacex-announce-a-me-INd9U8dLyt",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392105935",
+    "https://en.wikipedia.org/w/index.php?oldid=1391063504"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 3,
+   "category": "entertainment",
+   "cited_ids": [
+    "W018e13b046"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-18T12:15:01Z",
+   "inputs_sha256": "f26140b0dacc4aa7a928dec61d802a9511d82b3dea5d74c33004974e12dcb945",
+   "market_id": "tOIu6st5ON",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.538,
+   "rationale_sha256": "721ac44b116036a8425d4c1a2c2d6afb4c71e28f274ccea4f03bc427c08adcea",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.57,
+    0.62
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/AndyC/will-kevin-zhang-get-a-girlfriend-b",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389184851",
+    "https://en.wikipedia.org/w/index.php?oldid=1389473960"
+   ]
+  }
+ ],
+ "prev_hash": "9b4108e3e060e3935548ccb83bf13878beb20b30c9bee4b2da27d259f907a4a0",
+ "selection": {
+  "eligible": 31,
+  "excluded": {
+   "excluded tag": 8,
+   "no category": 1
+  },
+  "full_fetched": 40,
+  "open_candidates": 437
+ },
+ "skipped_markets": [],
+ "status": "ok"
+}
