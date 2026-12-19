@@ -1,0 +1,301 @@
+{
+ "calls_made": 50,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2026-12-19T11:30:35Z",
+ "date": "2026-12-19",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W76e5f88c80",
+    "Wbb915caabb"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-19T11:30:51Z",
+   "inputs_sha256": "99d420b6d88b71f41a5b5ba0e042d0d57a7edd015db0ab86f00b68749e34e938",
+   "market_id": "9p2tdZctg5",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.702,
+   "rationale_sha256": "485c33a1e6b9e6d6419c7706690c29965c581cb9c243907c5f04c5b147097a5b",
+   "sample_probabilities": [
+    0.66,
+    0.62,
+    0.7,
+    0.71,
+    0.82
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/GeorgeWilliam/will-aigenerated-content-be-banned",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392150735",
+    "https://en.wikipedia.org/w/index.php?oldid=1392075794"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-19T11:32:15Z",
+   "inputs_sha256": "58f448ca870adf1e1fe393b171251419e0be0e28eb637a3fca14bc43e17c5e3d",
+   "market_id": "Czl2Ed8OLN",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.17,
+   "rationale_sha256": "3e3ddd7e6ed2b09d7885d8db1be2dee509c24deafab6679a16c23bd5133df8f5",
+   "sample_probabilities": [
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.25
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Ding/will-any-country-officially-ban-or",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389089711",
+    "https://en.wikipedia.org/w/index.php?oldid=1390116771"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-19T11:33:54Z",
+   "inputs_sha256": "53b9b3ac46f30ce17c40e38d358c8980c7a2e61563d6332f9e83196aba02d2b8",
+   "market_id": "G4MIVKy4K6drhb8u11Jn",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.148,
+   "rationale_sha256": "4930c9c3d14e1e9ccf9d251441b8ca6890a86e6439a168dbeaff9918afcc6438",
+   "sample_probabilities": [
+    0.15,
+    0.15,
+    0.2,
+    0.12,
+    0.12
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/benjaminIkuta/will-costcos-in-us-further-devalue-b2acdbc89426",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391002171",
+    "https://en.wikipedia.org/w/index.php?oldid=1392240326"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 1,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-19T11:35:34Z",
+   "inputs_sha256": "c99fcadbe168d53d2c3fb463059a8920325af92ea879489264faf2c1aebf88b8",
+   "market_id": "L8gzucLPLS",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.364,
+   "rationale_sha256": "16018a6e4d82ed9aad8934130dbb4f39914a75b6b3bc9715e223b826374b1d94",
+   "sample_probabilities": [
+    0.3,
+    0.35,
+    0.32,
+    0.5,
+    0.35
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/EqRy/at-the-end-of-2026-will-an-ai-be-ab",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390709937",
+    "https://en.wikipedia.org/w/index.php?oldid=1380961904"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-19T11:37:15Z",
+   "inputs_sha256": "7abd020bc5c5584b6a022cf19262d7c21303895153e755c6dc063bf6dba00b57",
+   "market_id": "SRU0c5Ps8U",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.056,
+   "rationale_sha256": "4f054e1a25efe4061d367cd5f7f0c50a602b4c1641c8186b7c966fbbcca66453",
+   "sample_probabilities": [
+    0.07,
+    0.05,
+    0.05,
+    0.04,
+    0.07
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Drifting/will-timothee-chalamet-and-kylie-je-IzRy2IOOPS",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392097524",
+    "https://en.wikipedia.org/w/index.php?oldid=1392227738"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "W2f5ab0ef51",
+    "W31b3563f78"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-19T11:38:54Z",
+   "inputs_sha256": "2d92d36fcb48ca9461ea98557213f5bf74897544c1b19a76b7407fd18bf96be3",
+   "market_id": "dt28t9zszh",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.212,
+   "rationale_sha256": "15e440c07392f990b27a015a840e37c5880a7314ca3a2d0431fecf191bf41556",
+   "sample_probabilities": [
+    0.15,
+    0.22,
+    0.35,
+    0.22,
+    0.12
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/BrunoJ/will-microstrategy-mstr-be-excluded",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390450467",
+    "https://en.wikipedia.org/w/index.php?oldid=1390261916"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 2,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-19T11:40:34Z",
+   "inputs_sha256": "1427dc6f1011500691810666a8683a47b90784cdb8fc3b13af054be262111261",
+   "market_id": "qRSZNdd6qc",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.59,
+   "rationale_sha256": "bf3ec863ac0afb2f5c4aa40a74fe1a748c8530f0086a4a4e8b13d04c995e7bd6",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.6,
+    0.65,
+    0.7
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/HenriThunberg/6-many-more-ai-companies-will-begin",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1372662206",
+    "https://en.wikipedia.org/w/index.php?oldid=1391588475"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-19T11:42:14Z",
+   "inputs_sha256": "2abc60f849f05533f412e057b858c0cdf0d840315e5cd119c4f267c9f9da3c86",
+   "market_id": "sPlnd2E6u0",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.154,
+   "rationale_sha256": "9feda87c38e7986f96e893f19b33dffcc8820c708534c99740c78709ec2439c5",
+   "sample_probabilities": [
+    0.15,
+    0.15,
+    0.15,
+    0.12,
+    0.2
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Floodlines/will-china-and-the-us-become-ai-par",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392290050",
+    "https://en.wikipedia.org/w/index.php?oldid=1392270590"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 1,
+   "category": "entertainment",
+   "cited_ids": [
+    "W54752199f6",
+    "W7d782b6db6"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-19T11:43:54Z",
+   "inputs_sha256": "0ae2c6cc75ca1410bf26252a9bf9d750044878e5e034dfd9f2a15e99e6566189",
+   "market_id": "tAh2gI2RN9",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.186,
+   "rationale_sha256": "8f2bf21c8aa3c223779c228eb3ad5ac12ffcfffe646740aef0dc9761fae60010",
+   "sample_probabilities": [
+    0.5,
+    0.2,
+    0.08,
+    0.1,
+    0.05
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/10thOfficial/will-tom-brady-be-in-attendance-at",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392069871",
+    "https://en.wikipedia.org/w/index.php?oldid=1390022480"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "finance",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-19T11:45:34Z",
+   "inputs_sha256": "f48a5e28e6ba688288a11660ff5466d13e62c9ea7258813133d745e7b610664a",
+   "market_id": "tP56pOcREp",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.152,
+   "rationale_sha256": "e1c3255bda89611ee0560150feca5fd3aa202f94c8a903f2dd61d5cfbc078fa8",
+   "sample_probabilities": [
+    0.12,
+    0.15,
+    0.22,
+    0.15,
+    0.12
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/MachiNi/will-it-learn-that-anthropic-lied-t",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392322954",
+    "https://en.wikipedia.org/w/index.php?oldid=1392370666"
+   ]
+  }
+ ],
+ "prev_hash": "203deb08c7d50215a87adc68dfe3951921743d592dcd4c9b1742ade527924634",
+ "selection": {
+  "eligible": 34,
+  "excluded": {
+   "excluded tag": 5,
+   "no category": 1
+  },
+  "full_fetched": 40,
+  "open_candidates": 425
+ },
+ "skipped_markets": [],
+ "status": "ok"
+}
