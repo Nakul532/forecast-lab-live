@@ -1,0 +1,302 @@
+{
+ "calls_made": 51,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2026-12-20T11:40:08Z",
+ "date": "2026-12-20",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-20T11:40:20Z",
+   "inputs_sha256": "b1a96930488eb42d7a697622ea6f5eae34c88b5128dd33ea6cb2bc599af71fbb",
+   "market_id": "0zCOCgQItS",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.174,
+   "rationale_sha256": "5030c92436668a9a3c1eb66cf4294906b03880408a31e6fcf160f3507396fd4d",
+   "sample_probabilities": [
+    0.15,
+    0.15,
+    0.15,
+    0.2,
+    0.22
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/prismatic/google-trends-will-pangram-be-more",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390476366",
+    "https://en.wikipedia.org/w/index.php?oldid=1391268231"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 5,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-20T11:41:41Z",
+   "inputs_sha256": "5aa3ac77b22bb68e780c5402411205650a62375d12d4b170961d48c325b4d880",
+   "market_id": "CQQl9ZpCEc",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.5,
+   "rationale_sha256": "6ca41bbac55e9915cea0cba9fc473b30bf28677202d319a526d53db1cfcabdbf",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/ZandaZhu/will-this-market-have-at-least-250",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391051868",
+    "https://en.wikipedia.org/w/index.php?oldid=1388225890"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W1b532fcb03"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-20T11:43:21Z",
+   "inputs_sha256": "429f116c0ab1dabe8d1deeb4cb70aa6939af45c1726c316a16502a7d2d7524a2",
+   "market_id": "Op9cNSRtQq",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.398,
+   "rationale_sha256": "1072aeef4d0b4f29fd1a0396ff7a70418023137eee8a8edda34172f14416fdfd",
+   "sample_probabilities": [
+    0.2,
+    0.27,
+    0.42,
+    0.42,
+    0.68
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/waterlilly/will-the-us-andor-china-ban-at-leas",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392440805",
+    "https://en.wikipedia.org/w/index.php?oldid=1391436161"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-20T11:45:02Z",
+   "inputs_sha256": "c118d811584125395d79f25e4f88cfb4e3548d245e3bd50f201c8fb76a65d50a",
+   "market_id": "Qus2nCycQR",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.06,
+   "rationale_sha256": "9a448d4ee38aa9ca715a6b8cbc6df971f55dbac899d3b679c6b67e437d5ced75",
+   "sample_probabilities": [
+    0.05,
+    0.05,
+    0.1,
+    0.05,
+    0.05
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Ziddletwix/spiderman-brand-new-day-grosses-26",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391397479",
+    "https://en.wikipedia.org/w/index.php?oldid=1391759569"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "Wf60438538e"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-20T11:46:42Z",
+   "inputs_sha256": "aab1b5af8f7998f5440c3e1353fb3d12f71a2aa0c848365437623c07224e8916",
+   "market_id": "SOUln8RhZC",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.908,
+   "rationale_sha256": "5fc47e10e68c6dd6df70362099ba2e4605111cd6a3f86e7986f86f2981f33801",
+   "sample_probabilities": [
+    0.94,
+    0.95,
+    0.85,
+    0.94,
+    0.86
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/theman/will-nvidia-nvda-close-above-20000",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392337675",
+    "https://en.wikipedia.org/w/index.php?oldid=1371370113"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [
+    "Wb47cb36600"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-20T11:48:41Z",
+   "inputs_sha256": "61625172215bf376f723aafef568424be9405b235bee8407f066ce66f2687825",
+   "market_id": "c8N8qqdU2P",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.16,
+   "rationale_sha256": "a8cb4af1252c8ef6c7f5b1c27d4bdc0ce8fb5653ad698e9a84236bbe1a7f4b59",
+   "sample_probabilities": [
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.2
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Drifting/charli-xcx-scores-a-billboard-1-sin",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392491832",
+    "https://en.wikipedia.org/w/index.php?oldid=1389925617"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 1,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-20T11:50:21Z",
+   "inputs_sha256": "0b857ab35aefb5d5f2224afbf5ce5490735fbaa8f4896cb5d23de3bd553be4f9",
+   "market_id": "gCgRnttSQu",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.132,
+   "rationale_sha256": "37960436bada8ab327ccc846fff8e62081115c0530d80cf946737addd38c2eda",
+   "sample_probabilities": [
+    0.22,
+    0.15,
+    0.12,
+    0.05,
+    0.12
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Terminator2/will-anyone-get-me-to-miscount-the",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1388525026",
+    "https://en.wikipedia.org/w/index.php?oldid=1386454976"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "W0ce5dc0272"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-20T11:52:01Z",
+   "inputs_sha256": "b492bf8f962c7e58a242289d406f4a90015f6b533b386f2c0811382595e7803d",
+   "market_id": "lE29OqPERu",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.158,
+   "rationale_sha256": "f7c4bb936f4d130d412da182862b75b720295b02968fe129da72791c20d8d8a6",
+   "sample_probabilities": [
+    0.2,
+    0.1,
+    0.22,
+    0.12,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/JimMcMillan/will-the-cheapest-32gb-ddr5-kit-sti",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390710891"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 5,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-20T11:53:42Z",
+   "inputs_sha256": "31853e0f66d267fa37643c5dd8522b85a155a56a1bb44c7a6818a5d94a413986",
+   "market_id": "ngud5stAQR",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.5,
+   "rationale_sha256": "c8d906880e865b5f82ab6a1fb7dab79a99e0797049100a5d74217d4f77b1260f",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Jack1/will-hims-close-at-5000-or-higher-i",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390969435",
+    "https://en.wikipedia.org/w/index.php?oldid=1369698320"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "science",
+   "cited_ids": [
+    "W159865451b",
+    "W186909cee6"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-20T11:55:21Z",
+   "inputs_sha256": "5a594b5b90fd96862797d93bee9844c1df01e0e4bef1f21244be1e59424b2c28",
+   "market_id": "qpyLdEQg5s",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.048,
+   "rationale_sha256": "6501cb412979d09a29aece8722dd88975d769b9e6808c9043372a6cf9b4ce11e",
+   "sample_probabilities": [
+    0.05,
+    0.05,
+    0.04,
+    0.05,
+    0.05
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Krantz/will-the-telepathy-tapes-be-verifie",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392333383",
+    "https://en.wikipedia.org/w/index.php?oldid=1389825853"
+   ]
+  }
+ ],
+ "prev_hash": "3192b5dff36e2b98ef27ee827d392ce4fbceb325702fa684fffa8c12d78a0f1d",
+ "selection": {
+  "eligible": 35,
+  "excluded": {
+   "excluded tag": 4,
+   "no category": 1
+  },
+  "full_fetched": 40,
+  "open_candidates": 414
+ },
+ "skipped_markets": [],
+ "status": "ok"
+}
