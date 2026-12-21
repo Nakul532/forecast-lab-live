@@ -1,0 +1,306 @@
+{
+ "calls_made": 50,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2026-12-21T14:17:45Z",
+ "date": "2026-12-21",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": true,
+   "abstain_votes": 5,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-21T14:17:57Z",
+   "inputs_sha256": "264c3ec219521514d57c60287eefb09c576720b5526965976c842d5c723a58a1",
+   "market_id": "0Qq8Uz6QCN",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.5,
+   "rationale_sha256": "d26f398462656a4ce58be66dfa8e2180eb248c01fb5f1870107c95092ffa79fb",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Tetraspace/will-an-ai-chip-export-licencing-bi",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391682960",
+    "https://en.wikipedia.org/w/index.php?oldid=1390591020"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 1,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-21T14:19:23Z",
+   "inputs_sha256": "bc0d7985e94ae4877f1f5670cc0fc1732f0d859a3ae5b807327b8e6a1f8603df",
+   "market_id": "5CuE0E2n09",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.37,
+   "rationale_sha256": "25cf766bbc6c21a69e226dc89937504464958e69b92756b7f46d41279cf88eb8",
+   "sample_probabilities": [
+    0.4,
+    0.5,
+    0.3,
+    0.3,
+    0.35
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Ppau/gpus-piling-up-by-the-end-of-the-ye",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392068834",
+    "https://en.wikipedia.org/w/index.php?oldid=1390247150"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [
+    "W2aadb8bb8d",
+    "Wa1aa6ea97f"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-21T14:21:03Z",
+   "inputs_sha256": "01e47e462c30c2c3870285e134d6cf5c60e54febd22161a0e31b6fee1426cdc9",
+   "market_id": "8sgOE5LhQ8",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.222,
+   "rationale_sha256": "6c1fe2a25d4f4f4dd6b6d90661a961423a7b16a00e4bebda64331e11b3e59fd0",
+   "sample_probabilities": [
+    0.35,
+    0.12,
+    0.12,
+    0.4,
+    0.12
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/a_l_e_x/will-taylor-swift-rerelease-her-deb",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392292350",
+    "https://en.wikipedia.org/w/index.php?oldid=1391776853"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-21T14:22:43Z",
+   "inputs_sha256": "2c644f456f6fe4f67724c7f224dd4ad720f60a64b145483a8edaa3b1a12d08ac",
+   "market_id": "9cA0nqPChg",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.414,
+   "rationale_sha256": "0bb9876c0150b7353b6a96b244dc590b06a1e18b206a6615f0188323eaa3bc50",
+   "sample_probabilities": [
+    0.4,
+    0.35,
+    0.45,
+    0.45,
+    0.42
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/strutheo/will-the-highest-price-of-bitcoin-i",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391263927",
+    "https://en.wikipedia.org/w/index.php?oldid=1391593800"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "W9f6d57bdc9"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-21T14:24:23Z",
+   "inputs_sha256": "a6d531808f2fc41d8a49e8787700375d4ce22a077b2e7b5c9c8eeff3b6bdb62b",
+   "market_id": "9gzl5Rp902",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.518,
+   "rationale_sha256": "d93f61a910daac59991a7062fd3158177022f8650f90afa2e1e50d96a64f8005",
+   "sample_probabilities": [
+    0.35,
+    0.62,
+    0.35,
+    0.62,
+    0.65
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/PeterMillerc030/will-micron-hit-an-all-time-high-wi",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1385674339",
+    "https://en.wikipedia.org/w/index.php?oldid=1392665482"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W3345fa347e",
+    "W5a4cf3b16b"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-21T14:26:03Z",
+   "inputs_sha256": "446f2014498ec26d6dcbbb4e89ee3c875ba634b41f1b3fbd679eea0d80c856a3",
+   "market_id": "LZNpSSSSUq",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.398,
+   "rationale_sha256": "d7207e08865555bb5a088d071cd4c9ab1b602804699619f85a497296e562cb75",
+   "sample_probabilities": [
+    0.42,
+    0.25,
+    0.35,
+    0.62,
+    0.35
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/meineusername/will-moma-acquire-a-major-generativ",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392426005",
+    "https://en.wikipedia.org/w/index.php?oldid=1391074378"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "Wcb56bbbfd0"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-21T14:27:43Z",
+   "inputs_sha256": "8b671dffbb97547167abf1b8211d9bfc8bc2f2222c7facad4c14e5f51e3646fe",
+   "market_id": "gcgSchgtNL",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.318,
+   "rationale_sha256": "b86175a5b6cbf129d5bd86dc5c3e9d4357a23c153563f6ca7edff77eba2afe3e",
+   "sample_probabilities": [
+    0.35,
+    0.25,
+    0.32,
+    0.35,
+    0.32
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/RealityGame/will-there-be-a-data-leak-of-person-AUUp5dnNdE",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1388218538",
+    "https://en.wikipedia.org/w/index.php?oldid=1384559866"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [
+    "Wb63138ef49"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-21T14:29:23Z",
+   "inputs_sha256": "1f3cbaa82cb4cb3b63d5c791f8edf777bf6f3f8b0ef8f6a72a1ee866028ee189",
+   "market_id": "j8ZJJw4ybF0jGjJgPbrU",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.832,
+   "rationale_sha256": "ad66547a7c44b67c66203bdc249eb8caf37b17d9eb83d01424c849fae02fa53e",
+   "sample_probabilities": [
+    0.85,
+    0.75,
+    0.85,
+    0.85,
+    0.86
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/AmmonLam/will-mr-beasts-youtube-channel-be-t-412cb7acdccc",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391160569",
+    "https://en.wikipedia.org/w/index.php?oldid=1391736516"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-21T14:31:03Z",
+   "inputs_sha256": "cf2796be1cb155d0a9779417ff4bc5d64a4bb93e794cb6b9d1ed6c9e315b0c0d",
+   "market_id": "n6yn5d28S2",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.484,
+   "rationale_sha256": "4e52c854cc0c736f46b359cebc87a43b619d80bbbc88afe184c30e2b964e25c5",
+   "sample_probabilities": [
+    0.65,
+    0.55,
+    0.39,
+    0.38,
+    0.45
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Ernie/will-the-sp-500-increase-in-at-leas",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391599258",
+    "https://en.wikipedia.org/w/index.php?oldid=1389520795"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "Wfae1b13cac"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-21T14:32:43Z",
+   "inputs_sha256": "904f1f07ef121113e123ba732db6d86892bb107e1e2fae50f051fe898535e897",
+   "market_id": "z9NLy8OgAL",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.506,
+   "rationale_sha256": "105e80cf34e34b85386777f332641a415f3462bbdcecad74a923eb220a9e86e1",
+   "sample_probabilities": [
+    0.42,
+    0.45,
+    0.62,
+    0.62,
+    0.42
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/EmanuelR/will-a-government-mandate-restrict",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392370666",
+    "https://en.wikipedia.org/w/index.php?oldid=1392015350"
+   ]
+  }
+ ],
+ "prev_hash": "a670b6c896c5c8fd9f473c986de7ddb12d6bbb5e358d95551c8a32320af8420c",
+ "selection": {
+  "eligible": 36,
+  "excluded": {
+   "excluded tag": 2,
+   "no category": 2
+  },
+  "full_fetched": 40,
+  "open_candidates": 402
+ },
+ "skipped_markets": [],
+ "status": "ok"
+}
