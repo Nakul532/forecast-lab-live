@@ -1,0 +1,304 @@
+{
+ "calls_made": 50,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2026-12-22T13:31:26Z",
+ "date": "2026-12-22",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-22T13:31:39Z",
+   "inputs_sha256": "af520d0fdf076a8aca266c31c603182d2a5c846bddc80a1629badd2c9a8f7706",
+   "market_id": "6ZCpzAdP2Q",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.144,
+   "rationale_sha256": "a13d680eb816e22f75ff3a0ee91af79cd9508ef6bb0ea04f7d992ed0c6092088",
+   "sample_probabilities": [
+    0.15,
+    0.12,
+    0.15,
+    0.15,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/bagofsprite/will-a-hantavirus-vaccine-be-create",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392840430",
+    "https://en.wikipedia.org/w/index.php?oldid=1391276427"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 1,
+   "category": "entertainment",
+   "cited_ids": [
+    "W8ffa673d40",
+    "Wd7bf6e07b8"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-22T13:33:02Z",
+   "inputs_sha256": "f08eeefa264d38df04ed2e1a8b38c75af2ed179990555a3ec03e4a602dfaed21",
+   "market_id": "6iAzqoLfBQrsycRFABum",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.468,
+   "rationale_sha256": "b6c64ebbb53985488653839bf20c9555f1c85a3de789295fb4d88e3662426d9b",
+   "sample_probabilities": [
+    0.5,
+    0.62,
+    0.15,
+    0.32,
+    0.75
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/sortwie/will-a-movie-or-tv-series-based-on",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1388678657",
+    "https://en.wikipedia.org/w/index.php?oldid=1392511686"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-22T13:34:42Z",
+   "inputs_sha256": "69ba9e26d935e2cf0b0ba165a719756e58550f76ef73e630a62630ef037d9154",
+   "market_id": "NCq6NnyROp",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.318,
+   "rationale_sha256": "7af78ac90db902165a3a0c18ef9bbb7d0c57594a20911bd830fd1e2f346caa7f",
+   "sample_probabilities": [
+    0.2,
+    0.2,
+    0.22,
+    0.55,
+    0.42
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/RobinGreen/will-there-be-a-startup-with-zero-h",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392549505",
+    "https://en.wikipedia.org/w/index.php?oldid=1392157789"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "W7246cbe7a8",
+    "W85f22da9c1"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-22T13:36:22Z",
+   "inputs_sha256": "33cd3084e7ee00da78b2dd14dfa82f51a96a22b7432113c761d57373a5c00bfe",
+   "market_id": "Ophn0RNnRL",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.362,
+   "rationale_sha256": "7de180731475dcf3f3f9b8ec23532bef665f238e90fcd53cb8748741e085bc48",
+   "sample_probabilities": [
+    0.32,
+    0.42,
+    0.35,
+    0.4,
+    0.32
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/GregF/will-bitcoin-be-higher-than-77777-a",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391263927",
+    "https://en.wikipedia.org/w/index.php?oldid=1390290868"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W790e1a7130",
+    "Wcf0df2f951"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-22T13:38:02Z",
+   "inputs_sha256": "ad24b32b74f115e83d13489fce79a3c2a11cbe9205b49cfd8d18a40cdd9c7a19",
+   "market_id": "RtZluRz9zp",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.626,
+   "rationale_sha256": "aec9e5a1fe8d16104dd8f8a9120e1f1a01885d6f41a4a77587b1456fdec659ba",
+   "sample_probabilities": [
+    0.68,
+    0.6,
+    0.55,
+    0.65,
+    0.65
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/bens/will-there-be-a-good-ai-personal-as",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392285353",
+    "https://en.wikipedia.org/w/index.php?oldid=1392296096"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "W44ddab5ef6",
+    "W915a29346a"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-22T13:39:42Z",
+   "inputs_sha256": "c45f1b90f909a78f67631d172812c93688ef5628a3fd3afdba26d6628ef576de",
+   "market_id": "ce8qEFeMqgmNjnvaUsZr",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.82,
+   "rationale_sha256": "ac12b3d0dfef5c8e4c3fb66fcf2a2e66b82b47dec5e8d6b4d153828ea70571df",
+   "sample_probabilities": [
+    0.85,
+    0.82,
+    0.82,
+    0.75,
+    0.86
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/RemNi/will-nigeria-have-a-larger-gdp-than",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391547163",
+    "https://en.wikipedia.org/w/index.php?oldid=1392398305"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 1,
+   "category": "entertainment",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-22T13:41:22Z",
+   "inputs_sha256": "556804b700b31a65188a91ba4095342ff3a4657de342a5e723fabb6035ee821d",
+   "market_id": "dA88UcUuRZ",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.218,
+   "rationale_sha256": "822a97952c3222c70ce836ddf0ac3d0da1ecef6b3c07c87194d672ce13a6eb09",
+   "sample_probabilities": [
+    0.15,
+    0.12,
+    0.5,
+    0.12,
+    0.2
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/guiltybystander/scott-alexander-receives-another-cr",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390177439",
+    "https://en.wikipedia.org/w/index.php?oldid=1392145783"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 4,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-22T13:43:02Z",
+   "inputs_sha256": "c24c88ab6985977c9ce87eaaef0eb99810b6de52349cdb95ff3a9d7fa357204d",
+   "market_id": "lzhSU2ZnA8",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.424,
+   "rationale_sha256": "1da626c9f67ba9a7210d18ff929f4336495a4932e7482a56a366ba817cfe25c3",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.12,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/FlipPidot/will-polyoptions-volume-hit-1-billi",
+   "wikipedia_revisions": []
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "science",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-22T13:44:42Z",
+   "inputs_sha256": "6f67e7f4c8716036dc1f3c23edd7ef896b3b9dab54cbc52c5ca8351692ce2bb1",
+   "market_id": "szNztQCgcC",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.082,
+   "rationale_sha256": "3ad37a99fb4cdba110e3837f774a37c0e8769478cf361947618a1c24c645fe43",
+   "sample_probabilities": [
+    0.07,
+    0.07,
+    0.12,
+    0.07,
+    0.08
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/typeofemale/will-the-recent-china-alzheimers-cu",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392540022",
+    "https://en.wikipedia.org/w/index.php?oldid=1386709172"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W2db4158c94",
+    "W7527a1a605"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-22T13:46:23Z",
+   "inputs_sha256": "f7007a1f9fe32a65c8d0886fd13f73c290175e22a185f96b59cc320afaab9974",
+   "market_id": "ydph85Zupp",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.234,
+   "rationale_sha256": "797425c9c82b1105172e4d0793b6f730c549ac3e12dd1fb0e6033a93d31a1b29",
+   "sample_probabilities": [
+    0.15,
+    0.22,
+    0.3,
+    0.3,
+    0.2
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Conflux/will-i-get-punished-for-blindly-run",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392508471",
+    "https://en.wikipedia.org/w/index.php?oldid=1392792852"
+   ]
+  }
+ ],
+ "prev_hash": "3f5814b0ad888d31af47d86c3037fe2f130ee3b7273dd18f165df00bd3b51176",
+ "selection": {
+  "eligible": 33,
+  "excluded": {
+   "excluded tag": 6,
+   "no category": 1
+  },
+  "full_fetched": 40,
+  "open_candidates": 385
+ },
+ "skipped_markets": [],
+ "status": "ok"
+}
