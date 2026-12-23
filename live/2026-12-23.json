@@ -1,0 +1,300 @@
+{
+ "calls_made": 50,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2026-12-23T13:08:39Z",
+ "date": "2026-12-23",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": true,
+   "abstain_votes": 5,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-23T13:08:52Z",
+   "inputs_sha256": "32fc4d19f15372af8de64903f867b46f0ef5321977ada6d1173d08a9ad3c7fd2",
+   "market_id": "9gUI5zc9u5",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.17,
+   "rationale_sha256": "80f54d019db817fc23fddecd7393042dadb5f78d9e89147aa582864684b9bf2a",
+   "sample_probabilities": [
+    0.15,
+    0.15,
+    0.2,
+    0.2,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/prismatic/will-xai-be-1-on-artificial-analysi",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1323189863",
+    "https://en.wikipedia.org/w/index.php?oldid=1391107818"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W391159ed86",
+    "Wb03fc5ce3c"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-23T13:10:16Z",
+   "inputs_sha256": "b19f51019d52563992dc4caf197f30bbc494cbb585e02d099607d7d0c6bc57e0",
+   "market_id": "9tI9PnUOI2",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.02,
+   "rationale_sha256": "52a45986dec77e1dabed05c3d741dc0c908198cec1b7c1e0f91c78ddbfc9e190",
+   "sample_probabilities": [
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Rucker/will-grokipedia-surpass-english-wik",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390679281",
+    "https://en.wikipedia.org/w/index.php?oldid=1392949777"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-23T13:11:56Z",
+   "inputs_sha256": "8ca042917dd8d80150b59329536f08c338cf8dcd93e0b6da79bdd094f2861074",
+   "market_id": "APccdQz9dO",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.14,
+   "rationale_sha256": "defcce280d04aa83adc817ab970abaa3261dddab63ca0bca441f85a945009e7a",
+   "sample_probabilities": [
+    0.15,
+    0.1,
+    0.15,
+    0.15,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/GnosticGirl/will-an-ai-religion-have-more-than",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390863790",
+    "https://en.wikipedia.org/w/index.php?oldid=1388372760"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [
+    "W4b8c3d61f8",
+    "W91469759e2"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-23T13:13:36Z",
+   "inputs_sha256": "fa50e9e6c34dd8c0a2381d9e38dc8c3027e2c5d9f5e54987b940b9e860cc69de",
+   "market_id": "C0yNRt2Rc6",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.142,
+   "rationale_sha256": "a37a383cb5ce9b3c1faa7db910be9e428d851721bf21af4cf3830b0b0b3272d9",
+   "sample_probabilities": [
+    0.17,
+    0.15,
+    0.12,
+    0.12,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/asmith/will-backrooms-be-nominated-for-an",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392899982",
+    "https://en.wikipedia.org/w/index.php?oldid=1392134971"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-23T13:15:16Z",
+   "inputs_sha256": "9a6617b37f6d2ed841f4f9298f1bb981539cd66825f800e0e5ef52fb0786c6b3",
+   "market_id": "QNZc8Lqygg",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.11,
+   "rationale_sha256": "7cbb323c55c13c4aa6e8380c00ea544c3b9620f18020aaa3e935ba10316aea4f",
+   "sample_probabilities": [
+    0.15,
+    0.06,
+    0.07,
+    0.15,
+    0.12
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Ernie/will-the-sp-500-decrease-by-over-10-Inzdns5Nyg",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391599258",
+    "https://en.wikipedia.org/w/index.php?oldid=1389510894"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 4,
+   "category": "science",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-23T13:16:56Z",
+   "inputs_sha256": "244b060927b80a204cd33c854d7934b2f30486c1d0b2a0eb6a559d0a7220f004",
+   "market_id": "Rt8Ngy2LnL",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.424,
+   "rationale_sha256": "70bbbb86feae21d0e615c3c12f3cd60580812a600db024c17bf19a195eb61474",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.12,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/SaintB/will-siberian-nodes-generative-pipe",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392461485"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "Wda34692b68"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-23T13:18:36Z",
+   "inputs_sha256": "99203e729278fb2651d862723bdb6571cd14c800a4d7fd798ca7b1944db961ee",
+   "market_id": "n28OPLZttA",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.352,
+   "rationale_sha256": "9c73ccccade7ade4bde9dde8bd349b9e9b1ec9c1c00e5a758e0d9b3ce2a86051",
+   "sample_probabilities": [
+    0.42,
+    0.42,
+    0.3,
+    0.32,
+    0.3
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/JaundicedBaboon/openai-releases-another-batch-of-ma",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392738959",
+    "https://en.wikipedia.org/w/index.php?oldid=1392742150"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-23T13:20:16Z",
+   "inputs_sha256": "8efea80db078e2c5d5bdb38f0de03c0f945bab6b18dd49bcb9d569c75eb111ce",
+   "market_id": "npS8qgnSNQ",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.736,
+   "rationale_sha256": "555af9d750abb86328fafb034130ca11eca65b21d789c0d5270c3dffec124a8e",
+   "sample_probabilities": [
+    0.86,
+    0.45,
+    0.78,
+    0.99,
+    0.6
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/jcb/will-the-sp-500-close-up-or-down-by",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391599258",
+    "https://en.wikipedia.org/w/index.php?oldid=1392860242"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-23T13:21:56Z",
+   "inputs_sha256": "1394af7ed0cb15842f6a9c96cab15b3e587a9ece429d217fa083cc3f2c6d039f",
+   "market_id": "psc59d66QR",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.594,
+   "rationale_sha256": "061cdaadde698f0cf914385c59d3b1af25a009eef1c3ad7bd069a8535592bc49",
+   "sample_probabilities": [
+    0.62,
+    0.78,
+    0.55,
+    0.4,
+    0.62
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/SuperTaxGenius/10-year-treasury-yield-at-35-on-123",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1345795619",
+    "https://en.wikipedia.org/w/index.php?oldid=1389230664"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "W5f66d8d593"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-23T13:23:36Z",
+   "inputs_sha256": "e3d6433ac682ceedd38959171e6221a6df7a06dbde185c418c137eb53b2212fc",
+   "market_id": "rKY4QMcCO51g7nIwklAk",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.852,
+   "rationale_sha256": "9f515c425269c88626cb599aade39bc0d97c02e331e197569d3f0b6d1f566b29",
+   "sample_probabilities": [
+    0.85,
+    0.86,
+    0.85,
+    0.85,
+    0.85
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/JamesF/will-twitter-still-be-called-x-at-t",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391276988",
+    "https://en.wikipedia.org/w/index.php?oldid=1386462211"
+   ]
+  }
+ ],
+ "prev_hash": "e594f0fceaf2adb2b05cd272fa46f868431ad4561b3d8da160c5c8f47b78bf2c",
+ "selection": {
+  "eligible": 36,
+  "excluded": {
+   "excluded tag": 4
+  },
+  "full_fetched": 40,
+  "open_candidates": 374
+ },
+ "skipped_markets": [],
+ "status": "ok"
+}
