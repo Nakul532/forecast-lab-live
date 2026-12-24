@@ -1,0 +1,305 @@
+{
+ "calls_made": 50,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2026-12-24T13:17:07Z",
+ "date": "2026-12-24",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": true,
+   "abstain_votes": 4,
+   "category": "finance",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-24T13:17:22Z",
+   "inputs_sha256": "139ba2ca59a34fc10a7654ebe6425b4c1ef7af6ced09d88ff16decfd13ecadbd",
+   "market_id": "6tAdSE5sRt",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.556,
+   "rationale_sha256": "11cd0ae4828e22f7b65269c5b0b32e00a054156fb57c326bda2015ea50fb8571",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.78,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Jack1/apple-market-cap-below-4t-before-eo-cLtpt5Pns8",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392937183",
+    "https://en.wikipedia.org/w/index.php?oldid=1384730719"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W2b7289137c"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-24T13:18:45Z",
+   "inputs_sha256": "59ea41b7d47f0c6d6a2e6e4781bcfc0ad72dc21c35588bbe48b963d8a6008062",
+   "market_id": "OOIC8ZnPUc",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.138,
+   "rationale_sha256": "4c6673444094a74e778f498a55616baba02213c18e17064dd1d23782f378438a",
+   "sample_probabilities": [
+    0.12,
+    0.15,
+    0.15,
+    0.12,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/ShankarSivarajan/will-alibaba-release-a-opensource-m",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1386841025",
+    "https://en.wikipedia.org/w/index.php?oldid=1392145802"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "W16dbc1aa72",
+    "We9bb7734bf"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-24T13:20:25Z",
+   "inputs_sha256": "2f589eb920821a2de7707bcc69c80ccf19e61bc0eb2949dd7076762725997bc0",
+   "market_id": "Q0h8SEdEhC",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.698,
+   "rationale_sha256": "f5d522705b0f5f61c8973ea52743980cde733a71861a349821b7a50ed9b5bb8f",
+   "sample_probabilities": [
+    0.82,
+    0.85,
+    0.85,
+    0.12,
+    0.85
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/theman/will-anthropic-ant-have-a-higher-ma",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392991748",
+    "https://en.wikipedia.org/w/index.php?oldid=1392605966"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W7427d9b492"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-24T13:22:05Z",
+   "inputs_sha256": "47ba6bd51428e6e26f52d60615136f5e5dca802eb4cb2b85007c18740052fe22",
+   "market_id": "SLEhLELz8g",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.02,
+   "rationale_sha256": "31d449d3ed43815811e137043d5ac3b1ab72a1c299b5ea652cd7a79739bbd32e",
+   "sample_probabilities": [
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/00Cg9/all-millennium-prize-problems-solve-NSqpNzOcOO",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1393040352",
+    "https://en.wikipedia.org/w/index.php?oldid=1384834278"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [
+    "W5d1924b4dd",
+    "Wdc71325074"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-24T13:23:45Z",
+   "inputs_sha256": "2cda297fb89264a7811aca58fde9e17f1afd6e1ce8e30879457a4c61c4484cc4",
+   "market_id": "cE6ORtRCP9",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.494,
+   "rationale_sha256": "691ead3e5bebef9874e3aa175aae59e1cd0a988ff03c8295561eedba081d588a",
+   "sample_probabilities": [
+    0.6,
+    0.6,
+    0.63,
+    0.42,
+    0.22
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/jim/will-leopold-aschenbrenner-go-on-a",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390335002",
+    "https://en.wikipedia.org/w/index.php?oldid=1392020301"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 2,
+   "category": "entertainment",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-24T13:25:25Z",
+   "inputs_sha256": "a549163e9a4e23bafc4f444457e5662ee5c9b12c539107e23020afd89a922b80",
+   "market_id": "cyNOuuERqg",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.204,
+   "rationale_sha256": "310fa2751876e778f9dc357e6d5cc140ac9cf544bf914f50e092d1983ba8a0a8",
+   "sample_probabilities": [
+    0.1,
+    0.15,
+    0.15,
+    0.5,
+    0.12
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/SourceMaster/will-adventure-time-fionna-and-cake",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1388698754",
+    "https://en.wikipedia.org/w/index.php?oldid=1391367950"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 4,
+   "category": "science",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-24T13:27:05Z",
+   "inputs_sha256": "db52358d4fa193b7c2afc3ae9ec64f37507d5c129785404e7e55aca133cf5d95",
+   "market_id": "gO8q6dAQOt",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.254,
+   "rationale_sha256": "11ed3a075aeb260b9ed0b2fe1de4fd902afba949ffc6dc9e1c22b459b200589c",
+   "sample_probabilities": [
+    0.12,
+    0.5,
+    0.5,
+    0.1,
+    0.05
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/AutopoieticErgodicity/will-xi-jinping-mention-microplasti",
+   "wikipedia_revisions": []
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "W47bee7d28f",
+    "W5cea087822"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-24T13:28:45Z",
+   "inputs_sha256": "abc03da5c1587a2aaf67f72dfb4ca62f0af1cdfbda223df7937f6295f0afe80c",
+   "market_id": "gzP8zzN0ZI",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.082,
+   "rationale_sha256": "f837ca0f66ba6faa573ed463c67cf63d79c7072e5f2d71e1f42c25a4ce24a8bb",
+   "sample_probabilities": [
+    0.08,
+    0.07,
+    0.07,
+    0.12,
+    0.07
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Offerato/will-any-oil-company-reach-a-market",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392347580",
+    "https://en.wikipedia.org/w/index.php?oldid=1391784123"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W74f190091d"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-24T13:30:25Z",
+   "inputs_sha256": "a32a1614c6c8a4e7aa1c289344f450110d70db43ac833291e69aded20346e556",
+   "market_id": "hdy0nPpEsA",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.292,
+   "rationale_sha256": "ac88c7cd8f83e655635f6312fbf994f4b845b2126da13c01e75a9cb2d7a8cc83",
+   "sample_probabilities": [
+    0.42,
+    0.15,
+    0.42,
+    0.15,
+    0.32
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Jack1/openai-completes-an-ipo-in-2026-and",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1393093963",
+    "https://en.wikipedia.org/w/index.php?oldid=1391898847"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "Wadc92d5d67"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-24T13:32:05Z",
+   "inputs_sha256": "e287c1afe2e27cafb84d9f9daaa76bd45530cb1d3d5c5698550203aeeaf3b246",
+   "market_id": "s6nlLZP2QR",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.56,
+   "rationale_sha256": "79b6dbfb5b4e5f5f8725ecd62e3bb61283b693852d6b639e4adbdabbf6bf03ea",
+   "sample_probabilities": [
+    0.9,
+    0.6,
+    0.75,
+    0.2,
+    0.35
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/JaundicedBaboon/anthropic-releases-at-least-2-more",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392991748",
+    "https://en.wikipedia.org/w/index.php?oldid=1393059845"
+   ]
+  }
+ ],
+ "prev_hash": "7376dc460a830390035d80c5ec1d5e344605b33cc8b07f6942d36df0cc6a5eea",
+ "selection": {
+  "eligible": 34,
+  "excluded": {
+   "excluded tag": 6
+  },
+  "full_fetched": 40,
+  "open_candidates": 345
+ },
+ "skipped_markets": [],
+ "status": "ok"
+}
