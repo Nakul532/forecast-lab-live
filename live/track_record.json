@@ -1,24 +1,52 @@
 {
  "caveat": "Manifold is play money (mana). Aggregates only; no Manifold prices or question text are published here.",
- "updated_at": "2026-12-24T14:42:48Z",
+ "updated_at": "2026-12-25T14:36:00Z",
  "primary": "pool (w = 0.38 on AI-blind, logit; market alone where the AI abstains) vs market price at t, paired bootstrap 95% interval; the pool beats the market only if the interval is entirely below 0",
- "forecasts_total": 190,
- "still_open": 181,
- "resolved_scored": 9,
+ "forecasts_total": 200,
+ "still_open": 190,
+ "resolved_scored": 10,
  "resolved_not_scored": {},
- "scores": "not published until 10 markets have resolved",
+ "scores": {
+  "n": 10,
+  "yes_rate": 0.7,
+  "brier": {
+   "pool": 0.0999,
+   "market": 0.0973,
+   "base_rate": 0.3134,
+   "fifty": 0.25
+  },
+  "log_loss": {
+   "pool": 0.3349,
+   "market": 0.3145,
+   "base_rate": 0.8243,
+   "fifty": 0.6931
+  },
+  "ece": {
+   "pool": 0.1895,
+   "market": 0.1734
+  },
+  "ai_blind": {
+   "n": 10,
+   "brier": 0.266,
+   "log_loss": 0.7609,
+   "abstention_rate": 0.0
+  },
+  "pool_minus_market_brier": 0.0027,
+  "pool_minus_market_ci95": "not reported below n = 20"
+ },
  "by_category": {
   "entertainment": {
    "n": 2,
    "note": "fewer than 10 resolved; not scored separately"
   },
   "tech": {
-   "n": 7,
+   "n": 8,
    "note": "fewer than 10 resolved; not scored separately"
   }
  },
  "resolved_market_ids": [
   "9c2qggqdR9",
+  "IzgQuP696y",
   "OdUZqsZlOn",
   "Rd0pREuq9Q",
   "cUzRQAgN9d",
