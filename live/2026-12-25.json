@@ -1,0 +1,294 @@
+{
+ "calls_made": 50,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2026-12-25T13:05:30Z",
+ "date": "2026-12-25",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-25T13:05:42Z",
+   "inputs_sha256": "d8c436f852068f15cf625e0ac6d24929055059c5ea0a5e4d3c0dd06e322d4294",
+   "market_id": "AOUzOqOIER",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.104,
+   "rationale_sha256": "ca15849795f1d5f275f0d648c2970681ad082c882b3c6478e85fca4896c8ec8c",
+   "sample_probabilities": [
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.12
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/AIBear/did-openai-independently-discover-p",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1393093963",
+    "https://en.wikipedia.org/w/index.php?oldid=1393016450"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-25T13:07:09Z",
+   "inputs_sha256": "550874378077234867319d7dc09b31a7d5f61c22de39a7c75187c59e0e418387",
+   "market_id": "AcSn2zLOLL",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.414,
+   "rationale_sha256": "2c67df004e56ea8837126b1f940f754edccc3e4ef72d00884fe440f4c5fe1bdc",
+   "sample_probabilities": [
+    0.35,
+    0.35,
+    0.6,
+    0.42,
+    0.35
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Tyler31/will-us-inflation-be-3-or-more-in-2",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392585580",
+    "https://en.wikipedia.org/w/index.php?oldid=1389976745"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "We4f3996a76"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-25T13:08:49Z",
+   "inputs_sha256": "5e84e9adaa0b89f5478289caf0235486a329985a3a7a4819fa7c3e50bdcaec27",
+   "market_id": "EU8NCRREL9",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.604,
+   "rationale_sha256": "bacf476e3508c3caddaf2c17383ec2f43fe5220a66edaaee60147dec5a619c96",
+   "sample_probabilities": [
+    0.6,
+    0.6,
+    0.55,
+    0.62,
+    0.65
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/bessarabov/will-sp-500-increase-in-2026",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391599258",
+    "https://en.wikipedia.org/w/index.php?oldid=1392826749"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [
+    "Wb90243cf8d",
+    "Wd7a9c0d11a"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-25T13:10:29Z",
+   "inputs_sha256": "ec4df0746b57fa7a9da7c3a31b77fb045bc648e17288d5c5f6058d48402a9240",
+   "market_id": "GvPkk33AJJch6EnLWp7O",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.302,
+   "rationale_sha256": "26aca7e030073fa047607032ec4544716bb09c01f37ae8410c2394de07f76963",
+   "sample_probabilities": [
+    0.27,
+    0.35,
+    0.35,
+    0.27,
+    0.27
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/ChrisL5683/will-leo-dicaprio-and-timothee-chal",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392203484",
+    "https://en.wikipedia.org/w/index.php?oldid=1393193783"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-25T13:12:09Z",
+   "inputs_sha256": "34e86077c65d15954e8932c7e021caad776a80a89216f31c42bc16dbf5658515",
+   "market_id": "Q4AJnmdJtfJjWBfD0DG0",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.05,
+   "rationale_sha256": "5dfb32c56ae1793bdeba22fd6a67e88a68d5bfcf24eef694b5c7d013e9a1fc55",
+   "sample_probabilities": [
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/V4D0NTH8/is-eustass-captain-kid-the-son-of-d",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389959273",
+    "https://en.wikipedia.org/w/index.php?oldid=1391466395"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 1,
+   "category": "science",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-25T13:13:49Z",
+   "inputs_sha256": "0207ea063b5fe602161ba9767d256d172c2fae61a6683d78e544beb9ef65519c",
+   "market_id": "gsEnsR6AlQ",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.15,
+   "rationale_sha256": "90fd795a8cc4cb72f18c18b59b0b78462a465c6667e31680502ce0f211f85322",
+   "sample_probabilities": [
+    0.12,
+    0.15,
+    0.15,
+    0.18,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/JacobPfau/is-scale-unnecessary-for-intelligen",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390051866"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-25T13:15:29Z",
+   "inputs_sha256": "4a647996bff851e9e713edb6bfe114d69ed7ee85be37b3b21a5153439376817f",
+   "market_id": "hACld8CSRI",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.138,
+   "rationale_sha256": "e35d26a527b2493f03c51df1891a87119cea204c18d59e89e64d883e0a54ad69",
+   "sample_probabilities": [
+    0.12,
+    0.15,
+    0.15,
+    0.15,
+    0.12
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Ziddletwix/will-levents-proof-that-s2-admits-a",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1393257015",
+    "https://en.wikipedia.org/w/index.php?oldid=1391746941"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 5,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-25T13:17:09Z",
+   "inputs_sha256": "5903e23ba0e2fc5917540d7627a872844f2596ba3570402d2e2d5f7df7f373be",
+   "market_id": "huQpc62Z8N",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.5,
+   "rationale_sha256": "59f3c0cfd0d471cba99c7554961d5a94f9420043682ebd4814f276448fef3383",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/william_pi/will-this-markets-final-exceed-trad",
+   "wikipedia_revisions": []
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 3,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-25T13:18:49Z",
+   "inputs_sha256": "a7e30d8dc9e9c271709c70bfa5cdf35e2cdce5abd4d36363a9ce2374b6d74721",
+   "market_id": "nZ9h2LOOh8",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.324,
+   "rationale_sha256": "7f08816ede204a3f06d6eb15a3e7c4da6f6ab2167ccdaadf62f779eb3216d42f",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.05,
+    0.5,
+    0.07
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Terminator2/will-anyone-catch-me-out-5-times-at-tu9CgIREtd",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389647489",
+    "https://en.wikipedia.org/w/index.php?oldid=1388525026"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "finance",
+   "cited_ids": [
+    "We9bb7734bf"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-25T13:20:29Z",
+   "inputs_sha256": "817effec90f762a77d2d5929ac296f7cfaf67066bd3a9a8be7d83fe77ee315ee",
+   "market_id": "q95cg5EIlL",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.338,
+   "rationale_sha256": "2dfed53d50198bc20f66e5da4080f01e0e3aa3d179e40146f6dbe451104a2f62",
+   "sample_probabilities": [
+    0.35,
+    0.35,
+    0.35,
+    0.32,
+    0.32
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Simon74fe/will-anthropics-revenue-growth-reac",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392991748",
+    "https://en.wikipedia.org/w/index.php?oldid=1393093963"
+   ]
+  }
+ ],
+ "prev_hash": "6caa8a8b674bd565499a14945f20196150ae4601b4f7d32f56db1afa7ee4d407",
+ "selection": {
+  "eligible": 31,
+  "excluded": {
+   "excluded tag": 9
+  },
+  "full_fetched": 40,
+  "open_candidates": 49
+ },
+ "skipped_markets": [],
+ "status": "ok"
+}
