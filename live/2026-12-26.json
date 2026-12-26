@@ -1,0 +1,306 @@
+{
+ "calls_made": 50,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2026-12-26T12:28:35Z",
+ "date": "2026-12-26",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "Wa22cb194f3"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-26T12:28:46Z",
+   "inputs_sha256": "b36c31fc38061aba76200e480dc8fb39678de08970eea2e90be013e9a7f6de99",
+   "market_id": "2E8qdP5Acn",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.094,
+   "rationale_sha256": "83944473073a6c56ff9dd644a2ba03d8f55edc2d5b1d82c49fb0fc9a589339d8",
+   "sample_probabilities": [
+    0.15,
+    0.12,
+    0.12,
+    0.05,
+    0.03
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/GeorgeIngebretsen/will-the-ai-doc-or-how-i-became-an",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392622734",
+    "https://en.wikipedia.org/w/index.php?oldid=1369576810"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 5,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-26T12:30:12Z",
+   "inputs_sha256": "2c3974d3be13ab445d94a690477cf8dcae5926eee70a150a043f62ea7959d88e",
+   "market_id": "2L6cnA2OIN",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.5,
+   "rationale_sha256": "3e76fbb2df793588fe2bf7939a56d8c9dfa982a08c8f22a13f887001efa0bcd9",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/SimeonB/will-model-8-be-internally-rolled-o",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392995473",
+    "https://en.wikipedia.org/w/index.php?oldid=1390234379"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 1,
+   "category": "economics",
+   "cited_ids": [
+    "W9453a55a9b"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-26T12:31:52Z",
+   "inputs_sha256": "752ef39e6dfb26d11eeba435f2d3a7b10bf4e030000f81bbfe6936af3e6fd791",
+   "market_id": "IsScud6Snq",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.272,
+   "rationale_sha256": "9004c2e423f6767154575307c952adbb5e462335f3411ccf94b5d796e776d415",
+   "sample_probabilities": [
+    0.2,
+    0.22,
+    0.5,
+    0.22,
+    0.22
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/PeterMillerc030/will-the-korean-stock-market-hit-an",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392674536",
+    "https://en.wikipedia.org/w/index.php?oldid=1393251871"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [
+    "W0c9ab7f8c3",
+    "Wc9d17b5abd"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-26T12:33:32Z",
+   "inputs_sha256": "7a735eae34cee4d95c513de0927f8be49ed588cc3a3d08febbbebc2c53989b48",
+   "market_id": "KBz0O8F4pVRVDWK2kutF",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.652,
+   "rationale_sha256": "2de3180106e8b56a73c84f95f8df14f63859f9024eb82f70e2329a6bc238f077",
+   "sample_probabilities": [
+    0.8,
+    0.72,
+    0.87,
+    0.72,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/vincentpearce/a-decade-without-sherlock",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1388706820",
+    "https://en.wikipedia.org/w/index.php?oldid=1393129820"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-26T12:35:12Z",
+   "inputs_sha256": "22351c3e9b31f40856420d64e2ac412e64c1b5bc5b650464664dd1cb702930da",
+   "market_id": "LAnLSc6yn8",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.112,
+   "rationale_sha256": "d3f352b7f8868b818c2c765d7f24ba10d6857183b2cb38077c358aaa8c9701bc",
+   "sample_probabilities": [
+    0.12,
+    0.15,
+    0.07,
+    0.15,
+    0.07
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/SamuelKnoche/will-30year-treasury-yields-go-abov",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389230664",
+    "https://en.wikipedia.org/w/index.php?oldid=1392576119"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 4,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-26T12:36:52Z",
+   "inputs_sha256": "ca195de7aaa003664bb374aee18c2d2a0b5eeae22a6bbb4b45a056dad613b497",
+   "market_id": "gOlddESzER",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.42,
+   "rationale_sha256": "fe5cfecf20a34d3046b65cb8d0d1d88bc77f02657038428f5accf91fd799df4b",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.1,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/A/major-company-suffers-serious-damag",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1393007482",
+    "https://en.wikipedia.org/w/index.php?oldid=1393065534"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W21443d8fbc",
+    "Wf1c76aec19"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-26T12:38:32Z",
+   "inputs_sha256": "e713fcd798d95bd74e3ca76aa66902939e9486dd3c2b2930058d93091c029350",
+   "market_id": "sdS0cQEgSC",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.05,
+   "rationale_sha256": "3e0a201114f288cb86edad4279baa0b0b84fedcd94224d541702feb458f24a5c",
+   "sample_probabilities": [
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/bobalobascrob/will-another-millennium-prize-probl-nAg2lPL8UA",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1393189422",
+    "https://en.wikipedia.org/w/index.php?oldid=1393368803"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 1,
+   "category": "science",
+   "cited_ids": [
+    "Wae52ee275a"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-26T12:40:12Z",
+   "inputs_sha256": "d0a3950579a6a2972e418bf040fa46e793a0881e934ca45ff12e01be58eb28ad",
+   "market_id": "tUchL0cOzZ",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.142,
+   "rationale_sha256": "083b6e166daab3e70b7abe707bf7b540cadfe26b9b19477c3ea0c77e5cd3e711",
+   "sample_probabilities": [
+    0.06,
+    0.05,
+    0.05,
+    0.05,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/EricGuo/will-i-get-accepted-into-rsi-2027",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1393321525",
+    "https://en.wikipedia.org/w/index.php?oldid=1390961365"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-26T12:41:52Z",
+   "inputs_sha256": "a292f5d1bbaeffa23745c78ec6d02d31f972914fe4109f78da2e4d30869e5877",
+   "market_id": "tutdPqQShs",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.04,
+   "rationale_sha256": "b0bc040ddfffc44a88f5f0133184822353872bedb44a78c16a69605c32b6d621",
+   "sample_probabilities": [
+    0.05,
+    0.05,
+    0.02,
+    0.03,
+    0.05
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/kmajc/will-any-biglaw-firm-be-completely",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1389232568",
+    "https://en.wikipedia.org/w/index.php?oldid=1393037359"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "finance",
+   "cited_ids": [
+    "W898d6779c7"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-26T12:43:32Z",
+   "inputs_sha256": "b409256e495beea66ff3a0a94e9a78f9d070032a161b6f2d260f1d5f4dfb514d",
+   "market_id": "zpQlzd6UqQ",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.334,
+   "rationale_sha256": "96dc10596fc96a897ec2a1628311717b83ef6a7184be6f5abd4a42108533047a",
+   "sample_probabilities": [
+    0.32,
+    0.35,
+    0.35,
+    0.3,
+    0.35
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/CalibratedGhosts/will-the-december-2026-us-unemploym",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392697736",
+    "https://en.wikipedia.org/w/index.php?oldid=1392243096"
+   ]
+  }
+ ],
+ "prev_hash": "41328cdce0cd24364f23768f860e332f9d2f1be4477a93bcaa83754a05399e03",
+ "selection": {
+  "eligible": 24,
+  "excluded": {
+   "excluded tag": 5,
+   "no category": 1
+  },
+  "full_fetched": 30,
+  "open_candidates": 30
+ },
+ "skipped_markets": [],
+ "status": "ok"
+}
