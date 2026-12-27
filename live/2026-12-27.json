@@ -1,0 +1,307 @@
+{
+ "calls_made": 50,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2026-12-27T12:42:12Z",
+ "date": "2026-12-27",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W29c3e22fb4",
+    "W9eeccf3b7b"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-27T12:42:29Z",
+   "inputs_sha256": "99f01a8f7cdc0754839bb4401742d70beab2d7756373521bcaf0a9f301da291f",
+   "market_id": "60Rls06yPO",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.632,
+   "rationale_sha256": "90ff72aaad5a4092310fba0f58d36e12bb21390f3aeada7c0ba49050c9701f0e",
+   "sample_probabilities": [
+    0.66,
+    0.62,
+    0.6,
+    0.62,
+    0.66
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Bayesian/will-ai-progress-further-accelerate",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391511540",
+    "https://en.wikipedia.org/w/index.php?oldid=1393470184"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 2,
+   "category": "science",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-27T12:43:52Z",
+   "inputs_sha256": "f5397f55ec2c3d1eb4876ff7cf206493a94fa0acbd7fe12510a4dcd566ac9eeb",
+   "market_id": "CaD4fT57PQ2UbSKI64WV",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.154,
+   "rationale_sha256": "fbba2abcda9a19f2c60ae9ebfdd94555199916a402a1ebb7ed85830d17ff04f3",
+   "sample_probabilities": [
+    0.15,
+    0.2,
+    0.15,
+    0.12,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/GensingGenis/will-more-than-half-the-us-populati",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1368368925",
+    "https://en.wikipedia.org/w/index.php?oldid=1393483077"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [
+    "We1bbe73383"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-27T12:45:32Z",
+   "inputs_sha256": "db55d25a40cb7ca9d5044544151a424f497d6e0975447a1298779b7a611ced36",
+   "market_id": "Cs8U8LhzZq",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.272,
+   "rationale_sha256": "bca753c35972186940136222d7b220ce3f50e273d68be34a345673cceb37ed15",
+   "sample_probabilities": [
+    0.42,
+    0.22,
+    0.25,
+    0.12,
+    0.35
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/cash/will-taylor-swift-make-the-best-sel-6dI6PqhSRC",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1393471900",
+    "https://en.wikipedia.org/w/index.php?oldid=1390520074"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-27T12:47:12Z",
+   "inputs_sha256": "539cb39ef7b2f9a4bba28be55f6b6477966369e196e40f3b4f71e11c39fec99d",
+   "market_id": "D74249d3b9",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.68,
+   "rationale_sha256": "1e9050dcd84c87db44b6d056412d4acfd63bc0fea44836fdc3021d37b61a899e",
+   "sample_probabilities": [
+    0.65,
+    0.7,
+    0.75,
+    0.65,
+    0.65
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/JasonMendoza2008/will-2026-be-the-hottest-year-on-re-2PPOcnzRqy",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391244784",
+    "https://en.wikipedia.org/w/index.php?oldid=1387754725"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 2,
+   "category": "tech",
+   "cited_ids": [
+    "W859b6de695"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-27T12:48:52Z",
+   "inputs_sha256": "6756335211ca7c314628ffacbb6f080d7b21df33f9e48ed1b3de02265ad7f43b",
+   "market_id": "Lpt6cg0c8I",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.222,
+   "rationale_sha256": "7c88d70c99513394ec008dff8d9cc2a997ece749b8469e04991d624fec5261b6",
+   "sample_probabilities": [
+    0.5,
+    0.03,
+    0.5,
+    0.05,
+    0.03
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Terminator2/will-anyone-beat-me-40-at-rock-pape",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391484019",
+    "https://en.wikipedia.org/w/index.php?oldid=1379113755"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "W616669bef5",
+    "We80db6d5ed"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-27T12:50:32Z",
+   "inputs_sha256": "a885d69207d19a0a56c5c82a83788fdf46665e28acc73e6dfed7b8a60e5f8e74",
+   "market_id": "UO0I52LEnP",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.052,
+   "rationale_sha256": "d937d0d816ce56fb4c6e66a1e71c2c93141f1eaea8c342e55fb3abdb00ba09f9",
+   "sample_probabilities": [
+    0.04,
+    0.05,
+    0.07,
+    0.05,
+    0.05
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/EnopoletusHarding/will-us-real-gdp-in-q1-2030-be-at-l",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1393449031",
+    "https://en.wikipedia.org/w/index.php?oldid=1393306820"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "W33c0d48b39",
+    "W895a07b68b"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-27T12:52:12Z",
+   "inputs_sha256": "174e8b856ba602d14f5bca1f42239a7d4da562a93af2c2a0e8d61d1d6d04fef3",
+   "market_id": "nyQhnCP069",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.626,
+   "rationale_sha256": "45705066437cf9d96299e9f9d0556680f4b73d4620757025e2a2da7af298f684",
+   "sample_probabilities": [
+    0.35,
+    0.7,
+    0.73,
+    0.75,
+    0.6
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/ManiPart/will-nvidia-have-the-highest-market-U0csqsuzPh",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1393275565",
+    "https://en.wikipedia.org/w/index.php?oldid=1393480245"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "weather",
+   "cited_ids": [
+    "Wd56571f14e"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-27T12:53:52Z",
+   "inputs_sha256": "b3c37e6425ae9f595991cb0878d2be92c2d8a4674ad3a02fcd51e4d28527890c",
+   "market_id": "pRq8uqsEus",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.548,
+   "rationale_sha256": "d28abb7658e4b3c9f2b67324b462600b7a9e0d6429c3fa157dae1c500e750e15",
+   "sample_probabilities": [
+    0.52,
+    0.5,
+    0.57,
+    0.55,
+    0.6
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/JimD/will-the-groundhog-see-his-shadow-i-5RhtgclSy9",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391399347",
+    "https://en.wikipedia.org/w/index.php?oldid=1350333921"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 5,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-27T12:55:32Z",
+   "inputs_sha256": "d045b0a7154a440ebd9bb329af7ed3ebf8669dda714cb7e500a26e764cf28331",
+   "market_id": "sdUutQ5hq0",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.5,
+   "rationale_sha256": "e29df508ee662e5887d87fad3482b9a7f19119f1551389c3d89ee2188bde5204",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/ZviMowshowitz/pangram-say-average-feed-50-human-b",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1393511921",
+    "https://en.wikipedia.org/w/index.php?oldid=1393324593"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 3,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-27T12:57:12Z",
+   "inputs_sha256": "b65652f85446e1cd55798c18bb55d2f8a6d5e13154bddd561b3c8b8a3a52e388",
+   "market_id": "sq5QUqSdLz",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.215,
+   "rationale_sha256": "4cf3ccdaf391cb927e27f48e9c41b7c14672cf3f941839dc95d888d7ae39136f",
+   "sample_probabilities": [
+    0.5,
+    0.05,
+    0.5,
+    0.01,
+    0.015
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Tetrahydrofuran/will-i-make-usamo-2027-and-get-a-go",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1373717903",
+    "https://en.wikipedia.org/w/index.php?oldid=1393024674"
+   ]
+  }
+ ],
+ "prev_hash": "a2c93e66de61086ef004ce8b1fe84fb3600f9c604bb888c0c145e8790427486d",
+ "selection": {
+  "eligible": 17,
+  "excluded": {
+   "excluded tag": 4,
+   "no category": 1
+  },
+  "full_fetched": 22,
+  "open_candidates": 22
+ },
+ "skipped_markets": [],
+ "status": "ok"
+}
