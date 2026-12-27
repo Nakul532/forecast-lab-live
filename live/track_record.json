@@ -1,37 +1,37 @@
 {
  "caveat": "Manifold is play money (mana). Aggregates only; no Manifold prices or question text are published here.",
- "updated_at": "2026-12-26T14:00:01Z",
+ "updated_at": "2026-12-27T14:17:45Z",
  "primary": "pool (w = 0.38 on AI-blind, logit; market alone where the AI abstains) vs market price at t, paired bootstrap 95% interval; the pool beats the market only if the interval is entirely below 0",
- "forecasts_total": 210,
- "still_open": 200,
- "resolved_scored": 10,
+ "forecasts_total": 220,
+ "still_open": 209,
+ "resolved_scored": 11,
  "resolved_not_scored": {},
  "scores": {
-  "n": 10,
-  "yes_rate": 0.7,
+  "n": 11,
+  "yes_rate": 0.727,
   "brier": {
-   "pool": 0.0999,
-   "market": 0.0973,
-   "base_rate": 0.3134,
+   "pool": 0.0927,
+   "market": 0.0903,
+   "base_rate": 0.3234,
    "fifty": 0.25
   },
   "log_loss": {
-   "pool": 0.3349,
-   "market": 0.3145,
-   "base_rate": 0.8243,
+   "pool": 0.3184,
+   "market": 0.2999,
+   "base_rate": 0.8449,
    "fifty": 0.6931
   },
   "ece": {
-   "pool": 0.1895,
-   "market": 0.1734
+   "pool": 0.1852,
+   "market": 0.1706
   },
   "ai_blind": {
-   "n": 10,
-   "brier": 0.266,
-   "log_loss": 0.7609,
-   "abstention_rate": 0.0
+   "n": 11,
+   "brier": 0.2646,
+   "log_loss": 0.7548,
+   "abstention_rate": 0.091
   },
-  "pool_minus_market_brier": 0.0027,
+  "pool_minus_market_brier": 0.0024,
   "pool_minus_market_ci95": "not reported below n = 20"
  },
  "by_category": {
@@ -40,11 +40,12 @@
    "note": "fewer than 10 resolved; not scored separately"
   },
   "tech": {
-   "n": 8,
+   "n": 9,
    "note": "fewer than 10 resolved; not scored separately"
   }
  },
  "resolved_market_ids": [
+  "2L6cnA2OIN",
   "9c2qggqdR9",
   "IzgQuP696y",
   "OdUZqsZlOn",
