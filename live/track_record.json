@@ -1,58 +1,66 @@
 {
  "caveat": "Manifold is play money (mana). Aggregates only; no Manifold prices or question text are published here.",
- "updated_at": "2026-12-27T14:17:45Z",
+ "updated_at": "2026-12-28T17:35:17Z",
  "primary": "pool (w = 0.38 on AI-blind, logit; market alone where the AI abstains) vs market price at t, paired bootstrap 95% interval; the pool beats the market only if the interval is entirely below 0",
- "forecasts_total": 220,
- "still_open": 209,
- "resolved_scored": 11,
+ "forecasts_total": 227,
+ "still_open": 213,
+ "resolved_scored": 14,
  "resolved_not_scored": {},
  "scores": {
-  "n": 11,
-  "yes_rate": 0.727,
+  "n": 14,
+  "yes_rate": 0.714,
   "brier": {
-   "pool": 0.0927,
-   "market": 0.0903,
-   "base_rate": 0.3234,
+   "pool": 0.0734,
+   "market": 0.071,
+   "base_rate": 0.3148,
    "fifty": 0.25
   },
   "log_loss": {
-   "pool": 0.3184,
-   "market": 0.2999,
-   "base_rate": 0.8449,
+   "pool": 0.2605,
+   "market": 0.2378,
+   "base_rate": 0.8269,
    "fifty": 0.6931
   },
   "ece": {
-   "pool": 0.1852,
-   "market": 0.1706
+   "pool": 0.1555,
+   "market": 0.1362
   },
   "ai_blind": {
-   "n": 11,
-   "brier": 0.2646,
-   "log_loss": 0.7548,
-   "abstention_rate": 0.091
+   "n": 14,
+   "brier": 0.2732,
+   "log_loss": 0.7659,
+   "abstention_rate": 0.143
   },
-  "pool_minus_market_brier": 0.0024,
+  "pool_minus_market_brier": 0.0025,
   "pool_minus_market_ci95": "not reported below n = 20"
  },
  "by_category": {
+  "economics": {
+   "n": 1,
+   "note": "fewer than 10 resolved; not scored separately"
+  },
   "entertainment": {
    "n": 2,
    "note": "fewer than 10 resolved; not scored separately"
   },
   "tech": {
-   "n": 9,
-   "note": "fewer than 10 resolved; not scored separately"
+   "n": 11,
+   "brier_pool": 0.0779,
+   "brier_market": 0.0876
   }
  },
  "resolved_market_ids": [
   "2L6cnA2OIN",
+  "5P5S06n2N2",
   "9c2qggqdR9",
+  "9cA0nqPChg",
   "IzgQuP696y",
   "OdUZqsZlOn",
   "Rd0pREuq9Q",
   "cUzRQAgN9d",
   "dA9Qhstnz0",
   "jsLytLf0UKH6snZyMgqv",
+  "n28OPLZttA",
   "qRSZNdd6qc",
   "tyNgzgQQQc",
   "zhsZP2gQ8Q"
