@@ -1,0 +1,223 @@
+{
+ "calls_made": 35,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2026-12-28T15:38:30Z",
+ "date": "2026-12-28",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": false,
+   "abstain_votes": 2,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-28T15:38:42Z",
+   "inputs_sha256": "cfb837faff47449bb2b5cfd36c33187a0a73864f7919b2f4e3415269b83ba7af",
+   "market_id": "5yAucLzLCt",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.204,
+   "rationale_sha256": "639225564c00efa5d4179bae5b9b7ffb92bd96d4787b8f3923ec37fee265bc43",
+   "sample_probabilities": [
+    0.15,
+    0.07,
+    0.15,
+    0.15,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Terminator2/will-anyone-catch-me-out-5-times-at-2Oyz25sQS8",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1388525026",
+    "https://en.wikipedia.org/w/index.php?oldid=1393412508"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "science",
+   "cited_ids": [
+    "Wc1ccb51288"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-28T15:40:05Z",
+   "inputs_sha256": "c565652fd6003a8abb330dd3aa98c4c5ed714f3d2275c8190fb7c2119f4477b8",
+   "market_id": "6LZCP2R25g",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.096,
+   "rationale_sha256": "cf853f02b5279ed0d79bdec92577c0053d28fa8d6b8dcbf7f0b40854f4676766",
+   "sample_probabilities": [
+    0.08,
+    0.12,
+    0.15,
+    0.08,
+    0.05
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/cash/will-global-warming-be-2-celsius-or-nURz5IZqCL",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392068084",
+    "https://en.wikipedia.org/w/index.php?oldid=1392385053"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [
+    "Wa2c726870a"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-28T15:41:45Z",
+   "inputs_sha256": "91ae99cadca8aad65ecedb00cea65696b5c35d29355e7751772b8dde22d979ef",
+   "market_id": "d9thu6Igh9",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.022,
+   "rationale_sha256": "0ed691b3b3c3651aa871af51ca6c381a5058c9f758dca53e404f4ccf4dc25184",
+   "sample_probabilities": [
+    0.02,
+    0.05,
+    0.01,
+    0.01,
+    0.02
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/shankypanky/oscars-2027-will-an-actor-or-actres",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392622734",
+    "https://en.wikipedia.org/w/index.php?oldid=1373743974"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "economics",
+   "cited_ids": [
+    "W6d1234692f"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-28T15:43:26Z",
+   "inputs_sha256": "a1bb6112810c0921ee50a41e0aeb81c39b707c7256ddb8ec815933e5790c1001",
+   "market_id": "dcgU9PpRg8",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.142,
+   "rationale_sha256": "39dad7d2a473b8ea0558a1515897c8278d1554ef186af2b3498efcd171f93b6f",
+   "sample_probabilities": [
+    0.15,
+    0.15,
+    0.12,
+    0.22,
+    0.07
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/MiguelSanchezB/will-argentinas-yearoveryear-inflat-yEdEqAC5l9",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391150740",
+    "https://en.wikipedia.org/w/index.php?oldid=1392585580"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "Wdedd33646c"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-28T15:45:06Z",
+   "inputs_sha256": "3af08d0f370beac56d8540dc009e6648e30153dbf1fec8aa2912e3cd8a791528",
+   "market_id": "gZpygcpIQp",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.174,
+   "rationale_sha256": "a4b3bd10d0c207763479b304f6f79f2df9cc06b7ac0a20e5c2b1450d41fd5af1",
+   "sample_probabilities": [
+    0.15,
+    0.05,
+    0.22,
+    0.25,
+    0.2
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Tripping/will-valve-release-a-new-vr-game-be",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1386388935",
+    "https://en.wikipedia.org/w/index.php?oldid=1393521617"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 5,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-28T15:46:45Z",
+   "inputs_sha256": "55f35af72c14af6b86d44832df733cfe853d4f9891024b63f1e726735d702a3c",
+   "market_id": "s8nz6QStEl",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.5,
+   "rationale_sha256": "03e1b7991a3ac5cdfd57a7ce05735d8c7320ca0a88d578d985aeb70f18ea09d5",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Bayesian/opus-56-outperforms-63-astra-on-eci",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1393540430",
+    "https://en.wikipedia.org/w/index.php?oldid=1369423162"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 5,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-28T15:48:25Z",
+   "inputs_sha256": "79306db41119138505837d73ac404800c17c9ed9209a873dc4eb817b8fc7e79f",
+   "market_id": "tLsupIhlsO",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.5,
+   "rationale_sha256": "3308e0d6fd65ceac43c37e11f027de9a7fa7823cb009e1ff9254d1b37ba001ee",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/00Cg9/is-2026-the-last-normal-year-in-his",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1390759372",
+    "https://en.wikipedia.org/w/index.php?oldid=1393000250"
+   ]
+  }
+ ],
+ "note": "only 7 eligible markets found",
+ "prev_hash": "fde84871af28823fd605aae4d08f723080e96b4b43db918e03f92012f92d0a1e",
+ "selection": {
+  "eligible": 7,
+  "excluded": {
+   "excluded tag": 5,
+   "no category": 1
+  },
+  "full_fetched": 13,
+  "open_candidates": 13
+ },
+ "skipped_markets": [],
+ "status": "partial"
+}
