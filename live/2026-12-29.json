@@ -1,0 +1,87 @@
+{
+ "calls_made": 10,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2026-12-29T14:35:46Z",
+ "date": "2026-12-29",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "science",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-29T14:35:52Z",
+   "inputs_sha256": "3f53ea3d4c4cffd196f1589a4477824109c2b50a575d96e713d49a6091c58d61",
+   "market_id": "E0U2UCdSlO",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.132,
+   "rationale_sha256": "485bd1b183d222cd27de31ee864a057a83053e4b61cc0e9413c2e44120ff4048",
+   "sample_probabilities": [
+    0.15,
+    0.12,
+    0.12,
+    0.12,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Bayesian/will-anthropic-confirm-model-7-or-a",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1393630201",
+    "https://en.wikipedia.org/w/index.php?oldid=1392995473"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "weather",
+   "cited_ids": [
+    "Wd60ff9e0ee"
+   ],
+   "errors": [],
+   "forecast_time": "2026-12-29T14:37:14Z",
+   "inputs_sha256": "e049893dceddd3f44544288c0de1eb3f89d0031fec0c300bf6b78c13d3e37665",
+   "market_id": "ghNzSUyNg6",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.374,
+   "rationale_sha256": "544cdf856dda093b416953fc699b87acf2fa1ab2b667e2935dd794625dfa9b56",
+   "sample_probabilities": [
+    0.35,
+    0.62,
+    0.2,
+    0.35,
+    0.35
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Qoiuoiuoiu/will-it-snow-in-south-carolina-this",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1393818220",
+    "https://en.wikipedia.org/w/index.php?oldid=1390667151"
+   ]
+  }
+ ],
+ "note": "only 2 eligible markets found",
+ "prev_hash": "d56bb00833d642bc82ed3bd1ae1ad9afe35815c7fffedb0851f88f4a8c27c140",
+ "selection": {
+  "eligible": 2,
+  "excluded": {
+   "excluded tag": 6,
+   "no category": 1
+  },
+  "full_fetched": 9,
+  "open_candidates": 9
+ },
+ "skipped_markets": [],
+ "status": "partial"
+}
