@@ -1,0 +1,56 @@
+{
+ "calls_made": 5,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2026-12-30T13:41:57Z",
+ "date": "2026-12-30",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": true,
+   "abstain_votes": 3,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2026-12-30T13:42:03Z",
+   "inputs_sha256": "bd925e39e1a52b4f02ff3e657ef1c7192efe0a6c8c3fa2f19a97623b7dec180d",
+   "market_id": "Rn69h96C0n",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.274,
+   "rationale_sha256": "79693deb026aac1c776a17c60f21398950b15cda825ecc89c04742fd566917e0",
+   "sample_probabilities": [
+    0.12,
+    0.1,
+    0.5,
+    0.15,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/JohnMalt/will-the-next-gpt-70-model-be-named",
+   "wikipedia_revisions": []
+  }
+ ],
+ "note": "only 1 eligible markets found",
+ "prev_hash": "a8683184816def52c1edd186fbd9ddbb84db6863e982dca6f65bc766cdb042f1",
+ "selection": {
+  "eligible": 1,
+  "excluded": {
+   "excluded tag": 6,
+   "no category": 1
+  },
+  "full_fetched": 8,
+  "open_candidates": 8
+ },
+ "skipped_markets": [],
+ "status": "partial"
+}
