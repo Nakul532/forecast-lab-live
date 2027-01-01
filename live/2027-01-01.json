@@ -1,0 +1,301 @@
+{
+ "calls_made": 54,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2027-01-01T14:31:52Z",
+ "date": "2027-01-01",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2027-01-01T14:32:01Z",
+   "inputs_sha256": "13169438ed7287665b1634949bf4fa5d9b0231dac4fab2db0f0ec889838d2011",
+   "market_id": "2IP0ug8Ugc",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.222,
+   "rationale_sha256": "5f7e349198e66c5626c6f6655b6029077cfb43ed288a0b41d6422de970f4419f",
+   "sample_probabilities": [
+    0.22,
+    0.32,
+    0.2,
+    0.22,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/NcyRocks/will-i-get-a-job-through-a-referral",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1391207803",
+    "https://en.wikipedia.org/w/index.php?oldid=1393604627"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 5,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2027-01-01T14:33:24Z",
+   "inputs_sha256": "21a58e579667531f958f5a97972b2266a3adb14ebcbb02b7e9b5a24d664223b6",
+   "market_id": "58AshgLUO9",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.5,
+   "rationale_sha256": "4acabff498e95f67d3eb54ed4ecf398a97fb4b2e7809e9c9906a3d2b4c9baef9",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/ZviMowshowitz/will-zvi-pull-a-full-inkhaven-in-ja",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1367466794",
+    "https://en.wikipedia.org/w/index.php?oldid=1391893785"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W935c851b1d"
+   ],
+   "errors": [
+    "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Plea",
+    "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Plea"
+   ],
+   "forecast_time": "2027-01-01T14:35:03Z",
+   "inputs_sha256": "06709cd3c13b08a15773375d6deefeb1388c9c4aa09d7fe7a6589919b170d090",
+   "market_id": "6cLlpS9U95",
+   "n_samples_ok": 4,
+   "p_ai_blind": 0.48,
+   "rationale_sha256": "e6f04d04babfc11b2f6c992057d9249bc5da241ad55cb4fbd3689de07cddda7f",
+   "sample_probabilities": [
+    0.1,
+    0.85,
+    0.85,
+    0.12
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Simon74fe/will-anthropic-annual-recurring-rev",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1394347639",
+    "https://en.wikipedia.org/w/index.php?oldid=1393232846"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "science",
+   "cited_ids": [
+    "Wb833572b2e"
+   ],
+   "errors": [],
+   "forecast_time": "2027-01-01T14:37:24Z",
+   "inputs_sha256": "9f2ef38a645b4ec716cf63184a798539ed2507959aee1f2eadf6e07f1f1eae40",
+   "market_id": "IRICALPd0S",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.038,
+   "rationale_sha256": "df3e2afd31457d03199bd77fbeec0e572e0c9aa76cfdfc763b15619fd681bf46",
+   "sample_probabilities": [
+    0.07,
+    0.02,
+    0.03,
+    0.02,
+    0.05
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/jim/all-millennium-prize-problems-solve-StuCLzyLzz",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1394119432",
+    "https://en.wikipedia.org/w/index.php?oldid=1384834278"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W28e00b8b92"
+   ],
+   "errors": [
+    "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Plea",
+    "HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Plea"
+   ],
+   "forecast_time": "2027-01-01T14:39:04Z",
+   "inputs_sha256": "1d186e16ef77094d3881ee52b6c75b97bca0605f712655726bb26718518a894a",
+   "market_id": "P0d9p58gg9",
+   "n_samples_ok": 4,
+   "p_ai_blind": 0.5875,
+   "rationale_sha256": "77fe415a1878f1176de7cfbb0434735a11d74ed77545713a82927a9013e6c85b",
+   "sample_probabilities": [
+    0.95,
+    0.12,
+    0.32,
+    0.96
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Jack1/jensen-huang-announced-departure-as",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1394277920"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 5,
+   "category": "entertainment",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2027-01-01T14:41:24Z",
+   "inputs_sha256": "8474e4ea594ecd33cccb2585c8f96d4a7d40fbefa07913d17df1c714240cf50f",
+   "market_id": "fkxhEwwSGH9hv25efsee",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.5,
+   "rationale_sha256": "22f3cb6ba203dfe6137a0c1ea0fb231d99beda9e5053b8f9da3851976793f816",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/tfae/will-serie-be-alive-at-the-end-of-t",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1371035973",
+    "https://en.wikipedia.org/w/index.php?oldid=1391732585"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2027-01-01T14:43:04Z",
+   "inputs_sha256": "006444714c4607b29c390d78c7fe542c9b27a1debe9e010283adea23c01b9347",
+   "market_id": "lsgtCcdU5S",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.64,
+   "rationale_sha256": "34a6fb419987d939e5ccacd3a1f511e73f692dd49c0139a006f13cac03264364",
+   "sample_probabilities": [
+    0.6,
+    0.65,
+    0.65,
+    0.65,
+    0.65
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Marnix/if-xai-releases-a-game-before-2027",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1393560624",
+    "https://en.wikipedia.org/w/index.php?oldid=1394072150"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 2,
+   "category": "weather",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2027-01-01T14:44:44Z",
+   "inputs_sha256": "a7ce32db2103eb0fe51f1352f3a5d6b9fe79f38c294f129785fc7c69df86041f",
+   "market_id": "nyCASzghpU",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.458,
+   "rationale_sha256": "e486675da74321f03f83764cc1923a9c1d00b59a9463c66081005d1d23546baa",
+   "sample_probabilities": [
+    0.62,
+    0.42,
+    0.5,
+    0.5,
+    0.25
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/CryptoNeoLiberalist/will-texas-experience-blackouts-thi-spgZ5t2dnO",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1393223171",
+    "https://en.wikipedia.org/w/index.php?oldid=1393794410"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2027-01-01T14:46:24Z",
+   "inputs_sha256": "7a39370071ece352cae1d4b29dba020e5ad8203aca2cd884789fd0d54e3a7735",
+   "market_id": "s26AUL0Nth",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.168,
+   "rationale_sha256": "caad6a069f08965d18394c195d995ac4d6c2a88a448d70ec57a8d93dd5fbd56a",
+   "sample_probabilities": [
+    0.15,
+    0.2,
+    0.15,
+    0.12,
+    0.22
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/vdb/gta-vi-online-released-by-march-31",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1385319729",
+    "https://en.wikipedia.org/w/index.php?oldid=1393664927"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 1,
+   "category": "economics",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2027-01-01T14:48:04Z",
+   "inputs_sha256": "2eb1b7d4f5db5b5a7d48e7b247ff04525c955ec50e041112379d11e851f9d712",
+   "market_id": "uP2gAIRZLc",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.39,
+   "rationale_sha256": "0d5c2ec868c71c3a2c920537eda8891238d5708cf4fc4af017311d958c162164",
+   "sample_probabilities": [
+    0.35,
+    0.15,
+    0.35,
+    0.6,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/NestorHernandez/will-bitcoin-close-above-80000-on-a-Zu5gl0lZzs",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1394379820",
+    "https://en.wikipedia.org/w/index.php?oldid=1394381054"
+   ]
+  }
+ ],
+ "prev_hash": "ca9da10031a9b7dda3f8774b3e4c2435e7e0f550e237f3b311cbd63fda0bc5ac",
+ "selection": {
+  "eligible": 15,
+  "excluded": {
+   "excluded tag": 7,
+   "no category": 1
+  },
+  "full_fetched": 23,
+  "open_candidates": 23
+ },
+ "skipped_markets": [],
+ "status": "ok"
+}
