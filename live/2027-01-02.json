@@ -1,0 +1,303 @@
+{
+ "calls_made": 50,
+ "caveat": "Manifold is play money (mana). Forecasts only; Manifold prices are not published here.",
+ "created_at": "2027-01-02T13:03:13Z",
+ "date": "2027-01-02",
+ "forecaster": {
+  "abstain": "majority (3 of 5)",
+  "code_sha256": "9cb1a561086d6b590962f1cdd86f232cd74dbf1f9322d1b0a12bbd238f2043a8",
+  "evidence": "Wikipedia as of t, NOAA where relevant; no news (GDELT not used)",
+  "market_blind": true,
+  "model": "openai/gpt-oss-120b",
+  "pool": "computed at scoring: w = 0.38 on AI, market price at t rebuilt from Manifold bets; market alone where the AI abstains",
+  "prompt_version": "v2",
+  "provider": "groq",
+  "reasoning_effort": "low",
+  "samples": 5
+ },
+ "forecasts": [
+  {
+   "abstain": true,
+   "abstain_votes": 4,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2027-01-02T13:03:22Z",
+   "inputs_sha256": "46f13e2cc43b27faba1fcabdce1f2efdd1124518a0cf3a07d6231aba99bcef1d",
+   "market_id": "2Rd9zzNhER",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.5,
+   "rationale_sha256": "2d26715f73e45db554aea536deb293e7010e8298d176d9d3a79000ced9ec5adc",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/jimbot/will-the-next-astra-61-beat-the-nex",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1394395039",
+    "https://en.wikipedia.org/w/index.php?oldid=1393540430"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "entertainment",
+   "cited_ids": [
+    "W5cf0066cdc"
+   ],
+   "errors": [],
+   "forecast_time": "2027-01-02T13:04:47Z",
+   "inputs_sha256": "6a71ef806273ec2b45d02d9166448c4e0b4071868affb1e60a28ef9bfb579307",
+   "market_id": "An8plP9pUU",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.208,
+   "rationale_sha256": "cbb14107ba46c969c43bdbf6f07b3bb162becb5749052e10fcbdb0a876e9f68e",
+   "sample_probabilities": [
+    0.27,
+    0.2,
+    0.22,
+    0.15,
+    0.2
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Ziddletwix/will-dune-part-three-receive-more-o",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1393753113",
+    "https://en.wikipedia.org/w/index.php?oldid=1394533841"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W312a5190da"
+   ],
+   "errors": [],
+   "forecast_time": "2027-01-02T13:06:27Z",
+   "inputs_sha256": "187ddcb5a78288e77a587577cb7eb00954cc0853cfaf562c5221e2623264c495",
+   "market_id": "NEySRQRNLg",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.192,
+   "rationale_sha256": "10f975c281dc674e0d9a02ce12053fb64639d886ff89af18286b2abe83295dee",
+   "sample_probabilities": [
+    0.15,
+    0.12,
+    0.32,
+    0.22,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/jimbot/will-all-eight-independent-lean-che",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1394532762",
+    "https://en.wikipedia.org/w/index.php?oldid=1381023555"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "science",
+   "cited_ids": [
+    "Wc1ccb51288"
+   ],
+   "errors": [],
+   "forecast_time": "2027-01-02T13:08:07Z",
+   "inputs_sha256": "40f11022acc10b79412142a7f3b9d7bc1884c17a671a483cd8bb14574ecea987",
+   "market_id": "QsO9sUcR5q",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.094,
+   "rationale_sha256": "d4b605ba01b05a22d58d8e358cc154f7578a3679cd0bab80ff7e420db95b828c",
+   "sample_probabilities": [
+    0.1,
+    0.1,
+    0.05,
+    0.07,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/cash/will-global-warming-be-2-celsius-or-U0tIIszR88",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1392068084",
+    "https://en.wikipedia.org/w/index.php?oldid=1392385053"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 1,
+   "category": "entertainment",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2027-01-02T13:09:47Z",
+   "inputs_sha256": "59a4848aaa7822e7968db9da482ece8a92257f9e4bf3877bc844f6b88f3a8a3f",
+   "market_id": "UUAQng52sE",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.058,
+   "rationale_sha256": "638aa1288e06289746e14589ab1955fa5edeeb9d0ce72917df48f7c8570a81d3",
+   "sample_probabilities": [
+    0.02,
+    0.05,
+    0.12,
+    0.08,
+    0.02
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/polymathematic/will-the-odyssey-win-4-or-more-gold",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1393011582",
+    "https://en.wikipedia.org/w/index.php?oldid=1394360602"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 5,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2027-01-02T13:11:27Z",
+   "inputs_sha256": "9d41066406e0add98e1a3bfa3b4488b9c5a6875e46b796eae7831b29dd2c452e",
+   "market_id": "ZQt5sAnl5u",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.41,
+   "rationale_sha256": "9d306580d37cd7cbc75c1e0af76f54be74368325a1c78850d85136c1880c1192",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.05
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Terminator2/will-anyone-catch-me-out-5-times-at-dtdt2cANts",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1388525026",
+    "https://en.wikipedia.org/w/index.php?oldid=1393621068"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 3,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2027-01-02T13:13:07Z",
+   "inputs_sha256": "1d6dffe84b779018f2853c3dc76bee86ba126f52cd25a0b8fb98b8d239294923",
+   "market_id": "gCZPN8suSN",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.39,
+   "rationale_sha256": "a87df7931c5ee6b66fb6a266b07adb46506c46e09e3f31dbe791598781c22c1c",
+   "sample_probabilities": [
+    0.2,
+    0.5,
+    0.5,
+    0.5,
+    0.25
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Blocksterpen3/will-a-publicly-known-ai-model-achi-c2N9zZdL50",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1393964824",
+    "https://en.wikipedia.org/w/index.php?oldid=1393059845"
+   ]
+  },
+  {
+   "abstain": true,
+   "abstain_votes": 4,
+   "category": "tech",
+   "cited_ids": [],
+   "errors": [],
+   "forecast_time": "2027-01-02T13:14:47Z",
+   "inputs_sha256": "a8aa934912645a1f8e1a51f411357f437da428065832b6e80947ae3fd3a75595",
+   "market_id": "gtQ9p6U9EP",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.43,
+   "rationale_sha256": "477058c37a38e3163b14575f53acbd16634f8d1f88e1201230148292ea190f86",
+   "sample_probabilities": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.15
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/Terminator2/how-many-candies-are-in-the-jar-wil",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1388525026",
+    "https://en.wikipedia.org/w/index.php?oldid=1381209807"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "tech",
+   "cited_ids": [
+    "W1cbcd63cc7",
+    "Wadc92d5d67"
+   ],
+   "errors": [],
+   "forecast_time": "2027-01-02T13:16:27Z",
+   "inputs_sha256": "5d2ef9b17ecf52a90d5ad83fa37218a41e70adbe11d8ea707d003adaa103f572",
+   "market_id": "lqZPzgNRyQ",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.46,
+   "rationale_sha256": "ef4de60ba66390608de6afb1f44a936bf7decc3371435d63e989400cd741486c",
+   "sample_probabilities": [
+    0.32,
+    0.66,
+    0.45,
+    0.62,
+    0.25
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/BenHart/will-anthropic-release-any-generall",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1393059845",
+    "https://en.wikipedia.org/w/index.php?oldid=1394501315"
+   ]
+  },
+  {
+   "abstain": false,
+   "abstain_votes": 0,
+   "category": "science",
+   "cited_ids": [
+    "Wb833572b2e"
+   ],
+   "errors": [],
+   "forecast_time": "2027-01-02T13:18:07Z",
+   "inputs_sha256": "ffc0db70859a32971a9395d54559008e60f6f77e323110937614c525c5f326d6",
+   "market_id": "yEhsu2slZS",
+   "n_samples_ok": 5,
+   "p_ai_blind": 0.044,
+   "rationale_sha256": "9c28311c96da4c6fdb73eb069e1336a968123fac6ed71d9efe3cf72316621c1d",
+   "sample_probabilities": [
+    0.05,
+    0.05,
+    0.02,
+    0.05,
+    0.05
+   ],
+   "structured_sources": [],
+   "url": "https://manifold.markets/EMP/at-least-2-millennium-prize-problem",
+   "wikipedia_revisions": [
+    "https://en.wikipedia.org/w/index.php?oldid=1394119432",
+    "https://en.wikipedia.org/w/index.php?oldid=1394472576"
+   ]
+  }
+ ],
+ "prev_hash": "fe6d02853af011181f5eb69bd092945dea836660ca278fb76df497a95624abcf",
+ "selection": {
+  "eligible": 15,
+  "excluded": {
+   "excluded tag": 9,
+   "no category": 1
+  },
+  "full_fetched": 25,
+  "open_candidates": 25
+ },
+ "skipped_markets": [],
+ "status": "ok"
+}
